@@ -161,7 +161,7 @@ def main(piece, flags):
         jt = os.path.join(piece, "timing.json")
         if os.path.exists(jt) and json.load(open(jt)).get("estimated"):
             os.remove(jt); os.remove(tj)
-        if not os.path.exists(tj):
+        if not (os.path.exists(tj) and os.path.exists(os.path.join(piece, "voice", "voice.wav"))):
             run([sys.executable, "-u", os.path.join(ROOT, "prototype", "make_voice_long.py"), piece])
     node = lambda tool, *a: run(["node", os.path.join(SKILL, "tools", tool), piece, *a])
     node("build.mjs")
