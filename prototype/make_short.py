@@ -64,7 +64,7 @@ def next_slot():
 def main(piece, upload=False):
     piece = os.path.abspath(piece)
     scaffold(piece)
-    if not os.path.exists(os.path.join(piece, "src", "timing.js")):
+    if not (os.path.exists(os.path.join(piece, "src", "timing.js")) and os.path.exists(os.path.join(piece, "voice", "voice.wav"))):
         run([sys.executable, os.path.join(ROOT, "prototype", "make_voice.py"), piece])
     # every when('word', n) in the scenes must exist in the narration
     check = ("const fs=require('fs');eval(fs.readFileSync(process.argv[1],'utf8').replace(/^const /gm,'var '));"

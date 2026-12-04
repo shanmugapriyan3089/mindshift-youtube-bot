@@ -67,8 +67,11 @@ const WORDS = {json.dumps(words)};
 function when(word, n = 1) {{
   const norm = (s) => s.toLowerCase().replace(/[^a-z0-9%]/g, '');
   const want = norm(String(word));
-  let k = 0;
-  for (const w of WORDS) if (norm(w.text) === want && ++k === n) return w.start;
+  // exact words first; if that is not enough, also count the stem of a contraction the transcriber made ("rod'll" = "rod will")
+  for (const loose of [false, true]) {{
+    let k = 0;
+    for (const w of WORDS) if ((norm(w.text) === want || (loose && norm(w.text.split(/['’]/)[0]) === want)) && ++k === n) return w.start;
+  }}
   throw new Error('when(): word not in narration: ' + word + ' #' + n);
 }}
 """
