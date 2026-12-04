@@ -13,18 +13,37 @@ sys.path.insert(0, os.path.dirname(__file__))
 import story_pov as sp
 
 GAP = 0.35
+FALLBACK_MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"]
+
+
+def speak(lines, vdir):
+    """One clip per line, all from the SAME model so the voice stays consistent. Each model has its own free daily quota:
+    if one runs out, the whole story is re-spoken with the next one (same Charon voice)."""
+    mfile = os.path.join(vdir, "model.txt")
+    cached = open(mfile).read().strip() if os.path.exists(mfile) else None
+    models = list(dict.fromkeys([m for m in [cached, sp.TTS_MODEL] if m] + FALLBACK_MODELS))
+    clips = [os.path.join(vdir, f"line_{i:02d}.wav") for i in range(len(lines))]
+    for n, model in enumerate(models):
+        sp.TTS_MODEL = model
+        if cached != model:
+            for p in clips:
+                if os.path.exists(p): os.remove(p)
+            open(mfile, "w").write(model); cached = model
+        try:
+            for i, (text, p) in enumerate(zip(lines, clips)):
+                if not os.path.exists(p):
+                    print(f"  [voice] {i+1}/{len(lines)} ({model}): {text[:50]}")
+                    sp.gen_voice(text, p)   # click at the clip end is muted inside gen_voice
+            return clips
+        except SystemExit as e:
+            if "quota" not in str(e).lower() or n == len(models) - 1: raise
+            print(f"  {e} - switching to the next voice model")
 
 
 def main(piece):
     lines = json.load(open(os.path.join(piece, "story.json"), encoding="utf-8"))["lines"]
     vdir = os.path.join(piece, "voice"); os.makedirs(vdir, exist_ok=True)
-    clips = []
-    for i, text in enumerate(lines):
-        p = os.path.join(vdir, f"line_{i:02d}.wav")
-        if not os.path.exists(p):
-            print(f"  [voice] {i+1}/{len(lines)}: {text[:50]}")
-            sp.gen_voice(text, p)   # click at the clip end is muted inside gen_voice
-        clips.append(p)
+    clips = speak(lines, vdir)
 
     # join with a fixed pause, 48k stereo
     padded, starts, t = [], [], 0.0
