@@ -14,7 +14,7 @@ from make_voice import write_timing_js
 
 CHUNK_CHARS = 1250                                 # ~2 min of speech per TTS request (split in halves if the audio comes back empty or truncated)
 GAP = 0.45                                         # pause between chunks
-FALLBACK_MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"]
+FALLBACK_MODELS = []                               # none on purpose: every video uses the one channel voice; if its quota is out, wait a day
 
 
 def chunk_scenes(scenes):
