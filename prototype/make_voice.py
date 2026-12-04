@@ -40,7 +40,13 @@ def main(piece):
     os.remove(lst)
 
     # word timings (local, faster-whisper)
-    from faster_whisper import WhisperModel
+    try:
+        from faster_whisper import WhisperModel
+    except OSError:      # Windows app-control can block torch's DLLs; faster-whisper doesn't need torch to transcribe
+        import types
+        for k in [k for k in sys.modules if k == "torch" or k.startswith("torch.")]: del sys.modules[k]
+        sys.modules["torch"] = types.ModuleType("torch")
+        from faster_whisper import WhisperModel
     m = WhisperModel("small.en", device="cpu", compute_type="int8")
     segs, _ = m.transcribe(os.path.join(vdir, "voice.wav"), word_timestamps=True, language="en")
     words = [{"text": w.word.strip(), "start": round(w.start, 2), "end": round(w.end, 2)} for s in segs for w in s.words]
