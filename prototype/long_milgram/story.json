@@ -1,0 +1,688 @@
+{
+ "title": "The Milgram Experiment: What Really Happened",
+ "kind": "long",
+ "youtube": {
+  "title": "Would You Shock a Stranger? The Milgram Experiment (Full Story)",
+  "description": "New Haven, 1961. You answer an ad for a memory study at Yale. Then a man in a grey lab coat asks you to shock a stranger, all the way to 450 volts. 65% of people did. That's the legend.\n\nThis is the full story of Stanley Milgram's obedience experiments: the setup, the shocks, the 20+ variations, and what researchers found decades later in the archive and the tapes (and what replications still show).\n\nWould you have pressed the last switch, or been the first to stand up? Tell me in the comments.\n\n{chapters}\n\nSources:\n- Milgram, S. (1963). Behavioral Study of Obedience. Journal of Abnormal and Social Psychology, 67(4), 371-378.\n- Milgram, S. (1974). Obedience to Authority: An Experimental View. Harper & Row.\n- Baumrind, D. (1964). Some thoughts on ethics of research: After reading Milgram's \"Behavioral Study of Obedience.\" American Psychologist, 19(6).\n- Perry, G. (2012). Behind the Shock Machine: The Untold Story of the Notorious Milgram Psychology Experiments.\n- Perry, G., Brannigan, A., Wanner, R. A., & Stam, H. (2020). Credibility and Incredulity in Milgram's Obedience Experiments. Social Psychology Quarterly, 83(1).\n- Haslam, S. A., Loughnan, S., & Perry, G. (2014). Meta-Milgram: An Empirical Synthesis of the Obedience Experiments. PLoS ONE, 9(4), e93927.\n- Burger, J. M. (2009). Replicating Milgram: Would people still obey today? American Psychologist, 64(1), 1-11.\n\n#psychology #milgram #obedience #milgramexperiment #mindset",
+  "tags": [
+   "milgram experiment",
+   "stanley milgram",
+   "obedience to authority",
+   "psychology",
+   "social psychology",
+   "psychology experiment",
+   "milgram experiment explained",
+   "shock experiment",
+   "human behavior",
+   "mindshift productivity"
+  ]
+ },
+ "sources": [
+  "Milgram (1963) J Abnormal & Social Psych 67(4): 26 of 40 men (65%) reached 450 V; none stopped before 300 V; $4 + carfare; men aged 20-50.",
+  "Milgram (1974) Obedience to Authority: ~780 people in 20+ conditions; psychiatrists predicted ~1 in 1000 to the end; proximity 40%, touch 30%, phone 20.5%, Bridgeport 47.5%, two peers rebel 10%, ordinary man 20%; heart-condition 'new baseline' 65%.",
+  "Baumrind (1964) American Psychologist: ethics critique.",
+  "Follow-up questionnaire: 84% glad to have taken part, 1.3% sorry (Milgram 1974).",
+  "Perry (2012) Behind the Shock Machine: experimenter John Williams improvised and pressed some subjects 25+ times; Milgram said ~25% doubted, Perry estimates closer to half; delayed full debriefing for many.",
+  "Perry, Brannigan, Wanner & Stam (2020) Social Psychology Quarterly 83(1): those who believed the learner was in pain were ~2.5x more likely to defy.",
+  "Haslam, Loughnan & Perry (2014) PLoS ONE: 21 conditions, N=740, overall 43.6% to 450 V.",
+  "Burger (2009) American Psychologist: 70% willing to continue past 150 V vs 82.5% in Milgram's comparable condition; the fourth prod produced refusals.",
+  "Haslam & Reicher: 'engaged followership' interpretation."
+ ],
+ "thumbnail": {
+  "text": "WOULD YOU OBEY?",
+  "scene": 8
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "text": [
+    "The Shock",
+    "Machine"
+   ],
+   "sub": "Yale, 1961",
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "calm"
+    }
+   ],
+   "say": "Sixty-five percent of ordinary people gave what they believed was a deadly electric shock to a stranger, just because a man in a lab coat told them to. That's the legend. The real story, hidden in the archives for fifty years, is stranger."
+  },
+  {
+   "tag": "The ad",
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled"
+   },
+   "text": [
+    "WANTED:",
+    "a memory study",
+    "$4 an hour"
+   ],
+   "punch": true,
+   "props": [
+    "dollar"
+   ],
+   "side": "left",
+   "say": "It's the summer of nineteen sixty-one. You live in New Haven, Connecticut. In the local paper, you spot an ad. Yale University wants volunteers for a study of memory. Four dollars for one hour of your time."
+  },
+  {
+   "type": "stat",
+   "big": "40",
+   "label": [
+    "men per study,",
+    "aged 20 to 50"
+   ],
+   "filled": 40,
+   "say": "You're not a student. You might be a postman, a teacher, a salesman or a factory worker. Each version of the study uses forty men, aged twenty to fifty, from all walks of life."
+  },
+  {
+   "type": "list",
+   "heading": "Why Yale wants to know",
+   "items": [
+    "Eichmann is on trial",
+    "His defence: I obeyed orders",
+    "A young professor: Milgram"
+   ],
+   "props": [
+    "question"
+   ],
+   "say": "That same year, the world is watching the trial of Adolf Eichmann, one of the organisers of the Holocaust. His defence is that he only followed orders. A young Yale psychologist, Stanley Milgram, wants to know how far ordinary people will obey."
+  },
+  {
+   "tag": "The setup",
+   "who": [
+    {
+     "outfit": "coat",
+     "shirt": "grey",
+     "glasses": true,
+     "hair": "short",
+     "mood": "calm",
+     "name": "experimenter"
+    },
+    {
+     "shirt": "blue",
+     "mood": "happy",
+     "name": "Mr Wallace"
+    }
+   ],
+   "say": "You arrive at the lab. A stern man in a grey lab coat greets you. He's the experimenter. Another volunteer is already waiting, a friendly, middle-aged accountant called Mister Wallace."
+  },
+  {
+   "type": "stamp",
+   "stamp": "TEACHER",
+   "text": [
+    "You draw a slip of paper."
+   ],
+   "at": "teacher",
+   "say": "You both draw slips of paper to decide who plays which role. Yours says teacher. His says learner. What you don't know is that both slips say teacher."
+  },
+  {
+   "type": "list",
+   "heading": "In the next room",
+   "items": [
+    "Strapped into a chair",
+    "An electrode on his wrist",
+    "'I have a heart condition'"
+   ],
+   "props": [
+    "exclaim"
+   ],
+   "say": "In the next room, Mister Wallace is strapped into a chair, and an electrode is attached to his wrist. In one famous version, he mentions, a little nervously, that he has a heart condition."
+  },
+  {
+   "tag": "The machine",
+   "type": "list",
+   "heading": "The shock generator",
+   "items": [
+    "30 switches: 15 to 450 volts",
+    "'Slight shock'",
+    "'Danger: severe shock'",
+    "Then just: XXX"
+   ],
+   "say": "You sit down in front of a big grey machine. Thirty switches, from fifteen volts to four hundred and fifty. The labels run from slight shock, to danger, severe shock. The last two switches just say X X X."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "scared",
+    "shake": true
+   },
+   "text": [
+    "A real",
+    "45-volt",
+    "sample shock."
+   ],
+   "punch": true,
+   "props": [
+    "exclaim"
+   ],
+   "side": "left",
+   "say": "To prove it's real, the experimenter gives you a sample shock of forty-five volts. It stings. Now you know exactly what you're about to give someone else."
+  },
+  {
+   "tag": "The shocks",
+   "type": "list",
+   "heading": "The rules",
+   "items": [
+    "Read out word pairs",
+    "He picks the match",
+    "Wrong? Press a switch",
+    "Each time, one switch higher"
+   ],
+   "say": "The task is simple. You read word pairs into a microphone. He has to remember them. Every time he gets one wrong, you press a switch. And every time, you go one switch higher."
+  },
+  {
+   "type": "timeline",
+   "items": [
+    {
+     "when": "75 V",
+     "what": "a grunt",
+     "at": "grunt"
+    },
+    {
+     "when": "120 V",
+     "what": "he shouts that it hurts",
+     "at": "shouts"
+    },
+    {
+     "when": "150 V",
+     "what": "'Get me out of here!'",
+     "at": "yells"
+    }
+   ],
+   "props": [
+    "clock"
+   ],
+   "say": "At first it's fine. At seventy-five volts, you hear a grunt. At a hundred and twenty, he shouts that it hurts. At a hundred and fifty, he yells: get me out of here, I refuse to go on."
+  },
+  {
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "scared",
+     "name": "you",
+     "say": "He wants to stop!"
+    },
+    {
+     "outfit": "coat",
+     "shirt": "grey",
+     "glasses": true,
+     "hair": "short",
+     "mood": "calm",
+     "name": "experimenter",
+     "say": "Please continue.",
+     "at": "please"
+    }
+   ],
+   "say": "You turn around. You tell the man in the grey coat that the learner wants to stop. He doesn't raise his voice. He simply says: please continue."
+  },
+  {
+   "type": "list",
+   "heading": "The four prods",
+   "items": [
+    {
+     "text": "Please continue.",
+     "at": "please"
+    },
+    {
+     "text": "The experiment requires it.",
+     "at": "requires"
+    },
+    {
+     "text": "It is absolutely essential.",
+     "at": "absolutely"
+    },
+    {
+     "text": "You have no other choice.",
+     "at": "choice"
+    }
+   ],
+   "say": "If you hesitate, he has four lines, always in the same order. Please continue. The experiment requires that you continue. It is absolutely essential that you continue. You have no other choice, you must go on."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "scared"
+   },
+   "text": [
+    "Screams.",
+    "Banging.",
+    "Then...",
+    "silence."
+   ],
+   "punch": true,
+   "side": "left",
+   "say": "You keep going. The screams get worse. He shouts about his heart. Then he refuses to answer at all. After that, there's only silence. You're told to treat silence as a wrong answer."
+  },
+  {
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "angry",
+     "name": "you",
+     "shake": true,
+     "say": "Who is responsible?"
+    },
+    {
+     "outfit": "coat",
+     "shirt": "grey",
+     "glasses": true,
+     "hair": "short",
+     "mood": "calm",
+     "name": "experimenter",
+     "say": "I am responsible.",
+     "at": "am"
+    }
+   ],
+   "say": "Many teachers sweat, laugh nervously and argue. Some ask who is responsible if he gets hurt. The experimenter answers calmly: I am responsible. And many of them carry on."
+  },
+  {
+   "tag": "The result",
+   "type": "stat",
+   "big": "0.1%",
+   "label": [
+    "the experts' guess",
+    "for going all the way"
+   ],
+   "filled": 1,
+   "say": "Before the study, Milgram asked a group of psychiatrists to predict the result. They guessed that only about one person in a thousand would go all the way. A sick, sadistic fringe."
+  },
+  {
+   "type": "stat",
+   "big": "65%",
+   "label": [
+    "went all the way",
+    "to 450 volts"
+   ],
+   "filled": 65,
+   "col": "red",
+   "bigAt": "sixty",
+   "say": "The real number was sixty-five percent. Twenty-six out of forty ordinary men pressed every switch, all the way to four hundred and fifty volts. In the first study, not one stopped before three hundred."
+  },
+  {
+   "type": "quote",
+   "quote": [
+    "A poised businessman...",
+    "within 20 minutes,",
+    "a twitching,",
+    "stuttering wreck."
+   ],
+   "who": "Stanley Milgram, 1963",
+   "say": "And they weren't calm. Milgram wrote about a confident businessman who, within twenty minutes, was reduced to a twitching, stuttering wreck. People trembled, groaned, and dug their nails into their skin."
+  },
+  {
+   "type": "stamp",
+   "stamp": "FAKE",
+   "text": [
+    "No shocks. An actor.",
+    "A rigged draw."
+   ],
+   "at": "fake",
+   "say": "Because every shock was fake. Mister Wallace was an actor, an accountant named James McDonough, and the draw was rigged. No one was ever hurt. Or at least, that's how the story was told."
+  },
+  {
+   "tag": "The variations",
+   "type": "bars",
+   "heading": "Who went all the way?",
+   "unit": "%",
+   "bars": [
+    {
+     "label": "original",
+     "value": 65,
+     "hot": true
+    },
+    {
+     "label": "same room",
+     "value": 40,
+     "at": "room"
+    },
+    {
+     "label": "hand on plate",
+     "value": 30,
+     "at": "hand"
+    },
+    {
+     "label": "orders by phone",
+     "value": 20,
+     "at": "phone"
+    }
+   ],
+   "say": "Milgram ran more than twenty versions, with around seven hundred and eighty people. With the learner in the same room, obedience fell to forty percent. When teachers had to press his hand onto the plate, thirty. With orders by phone, about twenty."
+  },
+  {
+   "type": "versus",
+   "left": {
+    "head": "Yale lab",
+    "items": [
+     "Famous campus",
+     "65% obeyed"
+    ]
+   },
+   "right": {
+    "head": "Shabby office",
+    "items": [
+     "Bridgeport",
+     "48% obeyed"
+    ]
+   },
+   "say": "He moved it out of Yale, to a shabby office in the nearby town of Bridgeport, with no university name attached. Almost half still went all the way. The authority wasn't just the building."
+  },
+  {
+   "who": [
+    {
+     "shirt": "grey",
+     "mood": "angry",
+     "name": "actor",
+     "arms": [
+      0.8,
+      -0.5
+     ]
+    },
+    {
+     "shirt": "green",
+     "mood": "angry",
+     "name": "actor",
+     "arms": [
+      -0.5,
+      0.8
+     ]
+    },
+    {
+     "shirt": "terra",
+     "mood": "wow",
+     "name": "you"
+    }
+   ],
+   "say": "But the biggest drop came when you weren't alone. With two other teachers, secretly actors, who refused to go on, only about one in ten went all the way. One person saying no gave everyone else permission."
+  },
+  {
+   "type": "stat",
+   "big": "20%",
+   "label": [
+    "when an ordinary",
+    "man gave orders"
+   ],
+   "filled": 20,
+   "say": "And when the orders came from an ordinary man instead of a scientist, obedience fell to about twenty percent. It wasn't about cruelty. It was about who was asking, and how close the victim was."
+  },
+  {
+   "tag": "The fallout",
+   "type": "timeline",
+   "items": [
+    {
+     "when": "1963",
+     "what": "the paper is published",
+     "at": "published"
+    },
+    {
+     "when": "1964",
+     "what": "Baumrind: unethical",
+     "at": "later"
+    },
+    {
+     "when": "1974",
+     "what": "the book makes it famous",
+     "at": "book"
+    }
+   ],
+   "props": [
+    "book"
+   ],
+   "say": "Milgram published in nineteen sixty-three, and the world was stunned. A year later, psychologist Diana Baumrind attacked the ethics. Stressing people like this, she argued, could do lasting harm. In nineteen seventy-four, his book made the study world-famous."
+  },
+  {
+   "type": "stat",
+   "big": "84%",
+   "label": [
+    "said they were glad",
+    "they took part"
+   ],
+   "filled": 84,
+   "say": "Milgram defended himself with a survey. Eighty-four percent of his volunteers said they were glad they had taken part. Only about one percent said they were sorry. For decades, that settled it."
+  },
+  {
+   "tag": "The archive",
+   "type": "title",
+   "text": [
+    "What the",
+    "tapes",
+    "show"
+   ],
+   "sub": "Gina Perry, 2012",
+   "who": [
+    {
+     "outfit": "coat",
+     "shirt": "grey",
+     "glasses": true,
+     "hair": "short",
+     "mood": "puzzled"
+    }
+   ],
+   "say": "Then an Australian psychologist, Gina Perry, spent years in Milgram's archive at Yale. She listened to the original recordings, and tracked down people who had once sat in that chair."
+  },
+  {
+   "who": {
+    "outfit": "coat",
+    "shirt": "grey",
+    "glasses": true,
+    "hair": "short",
+    "mood": "angry",
+    "name": "experimenter"
+   },
+   "text": [
+    "Not four prods.",
+    "Sometimes",
+    "25 or more."
+   ],
+   "punch": true,
+   "side": "right",
+   "props": [
+    "exclaim"
+   ],
+   "say": "First, the script wasn't always followed. On the tapes, the experimenter improvises. He invents new arguments, and with some teachers he pushes again and again, twenty-five times or more."
+  },
+  {
+   "type": "stat",
+   "big": "1 in 2",
+   "label": [
+    "may have doubted",
+    "the shocks were real"
+   ],
+   "filled": 50,
+   "say": "Second, not everyone believed it. Milgram said about a quarter of his volunteers had doubts. Perry concluded it was closer to half. The screams came from a tape recorder, and some teachers noticed."
+  },
+  {
+   "type": "versus",
+   "left": {
+    "head": "Believed it",
+    "items": [
+     "More likely",
+     "to stop"
+    ]
+   },
+   "right": {
+    "head": "Doubted it",
+    "items": [
+     "More likely",
+     "to go on"
+    ]
+   },
+   "say": "And it mattered. In an unpublished survey from Milgram's own lab, reanalysed in twenty nineteen, volunteers who believed the learner was in pain were about two and a half times more likely to defy the experimenter."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "scared"
+   },
+   "text": [
+    "The full truth",
+    "came weeks or",
+    "months later."
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "clock"
+   ],
+   "say": "Third, according to Perry, many volunteers were not told the full truth on the day. Some went home believing they really had hurt a man, until a report arrived in the mail, months later."
+  },
+  {
+   "type": "stat",
+   "big": "44%",
+   "label": [
+    "went all the way,",
+    "across 21 versions"
+   ],
+   "filled": 44,
+   "say": "And the famous sixty-five percent was just one version. Across twenty-one versions, with seven hundred and forty people, a twenty fourteen analysis found fewer than half went all the way. About forty-four percent."
+  },
+  {
+   "tag": "Replications",
+   "type": "stat",
+   "big": "70%",
+   "label": [
+    "ready to go past",
+    "150 volts (2009)"
+   ],
+   "filled": 70,
+   "col": "red",
+   "say": "Still, the effect doesn't go away. In two thousand nine, Jerry Burger repeated the study, stopping safely at a hundred and fifty volts. Seventy percent were ready to keep going. In Milgram's version, it was about eighty-three."
+  },
+  {
+   "who": [
+    {
+     "outfit": "coat",
+     "shirt": "grey",
+     "glasses": true,
+     "hair": "short",
+     "mood": "angry",
+     "name": "experimenter",
+     "say": "You have no choice."
+    },
+    {
+     "shirt": "terra",
+     "mood": "angry",
+     "name": "you",
+     "arms": [
+      -0.6,
+      -0.6
+     ],
+     "flip": {
+      "at": "refused",
+      "mood": "happy"
+     }
+    }
+   ],
+   "say": "But Burger noticed something. Whenever the experimenter used the fourth line, the one that sounds most like a direct order, you have no other choice, people refused. Every single time."
+  },
+  {
+   "type": "quote",
+   "quote": [
+    "Not blind obedience.",
+    "Belief in the cause."
+   ],
+   "who": "Haslam and Reicher's view",
+   "say": "Psychologists Alex Haslam and Stephen Reicher argue that people weren't obeying like robots. They kept going because they believed in the science, and in the man asking. When he simply gave orders, they rebelled."
+  },
+  {
+   "tag": "What it means",
+   "type": "list",
+   "heading": "The real lessons",
+   "items": [
+    "Authority works up close",
+    "Distance makes harm easier",
+    "One rebel changes the room",
+    "Bare orders often fail"
+   ],
+   "props": [
+    "bulb"
+   ],
+   "say": "So what's left? Something more useful than the legend. Authority works best when it's close, and the victim is far away. One person who refuses changes the whole room. And bare orders often fail."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled"
+   },
+   "text": [
+    "Not monsters.",
+    "Good people",
+    "doing the",
+    "'right' thing."
+   ],
+   "punch": true,
+   "side": "left",
+   "say": "The scariest part isn't that people are monsters. It's that most of those men thought they were doing the right thing. They were helping science. That's how ordinary people end up doing harm."
+  },
+  {
+   "type": "versus",
+   "left": {
+    "head": "In the lab",
+    "items": [
+     "A grey coat",
+     "A machine"
+    ]
+   },
+   "right": {
+    "head": "In your life",
+    "items": [
+     "A boss",
+     "A group chat",
+     "A rulebook"
+    ]
+   },
+   "say": "Your shock machine won't look like a machine. It's a boss who says it's just how things are done. A group that laughs at someone. A rule that hurts the person in front of you."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled"
+   },
+   "text": [
+    "Ask:",
+    "who is this",
+    "really for?"
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "question"
+   ],
+   "say": "So when someone tells you that the plan requires that you continue, stop and ask. Who is this really for? And who is on the other side of the wall?"
+  },
+  {
+   "type": "stat",
+   "big": "1",
+   "label": [
+    "person saying no",
+    "can be enough"
+   ],
+   "filled": 2,
+   "col": "red",
+   "say": "And remember the most hopeful number in the whole story. One. When just one or two people said no, almost everyone else found the courage to stop too."
+  },
+  {
+   "tag": "You",
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "puzzled",
+     "name": "you"
+    },
+    {
+     "outfit": "coat",
+     "shirt": "grey",
+     "glasses": true,
+     "hair": "short",
+     "mood": "calm",
+     "name": "experimenter"
+    }
+   ],
+   "props": [
+    "question"
+   ],
+   "say": "So here's my question for you. Would you have pressed the last switch? Or would you be the one who stands up first? Tell me honestly in the comments. And subscribe for the next experiment."
+  }
+ ]
+}
