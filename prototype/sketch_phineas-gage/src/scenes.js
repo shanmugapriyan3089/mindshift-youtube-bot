@@ -5,7 +5,7 @@
 // =====================================================================
 
 const GY = 1235;
-const HITS = [when('explodes'), when('survive'), when('longer'), when('monster')];
+const HITS = [when('live'), when('spark'), when('longer'), when('monster')];
 const ROD = '#5a5048';
 
 // railroad track along the ground
@@ -30,22 +30,21 @@ function brain(cx, cy, rx, ry, key, part = 1, front = 0) {
 }
 
 const SCENES = [
-// ---- 1. a rod is coming ------------------------------------------------------------------------
+// ---- 1. a rod is coming: everything is on the page at t = 0 -----------------------------------------
 () => {
-  sketchPage({ grid: 'dots' });
-  track(110, 920, 'tk1', ev(when('railroad') - 0.3, 0.6));
-  const hy = onGround(GY, 74), hit = TT >= when('head');
-  person(420, hy, 74, { key: 'hero', mood: TT >= when('survive') ? 'wow' : hit ? 'scared' : 'calm', look: hit ? [1, -0.6] : [0, 0], arms: [-1.2, -1.2] });
-  // "an iron rod will shoot straight through your head": the rod and its dotted path
-  if (TT >= when('iron')) {
-    rod([700, 1180], [790, 620], 'r1', ev(when('iron'), 0.4));
-    handLetter('iron rod', 820, 560, 44, { col: SK.ink, key: 'irl', reveal: ev(when('iron') + 0.2, 0.3) });
-  }
-  if (hit) { ctx.save(); ctx.setLineDash([14, 12]); gline([[380, hy + 60], [445, hy - 140], [470, hy - 230]], { key: 'path1', w: 5, col: SK.red, second: false, part: ev(when('head'), 0.4) }); ctx.restore(); }
-  if (TT >= when('survive')) { handLetter('you survive', 420, 520, 72, { face: 'marker', col: SK.green, key: 'srv', reveal: ev(when('survive'), 0.4) }); }
-  pageTag('vermont');
-  say([[S[0], ['a railroad foreman', 'in Vermont.'], [[0, 'foreman']]], [when('in', 2), ['an iron rod will', 'pierce your head.'], [[1, 'your head.']]],
-       [when('and', 1), ["and you'll survive."], [[0, 'survive.']]]], S[0]);
+  sketchPage({ grid: 'dots' }); ground('g1', GY);
+  const r = 125, hx = 600, hy = onGround(GY, r), live = TT >= when('live') - 0.15;
+  person(hx, hy, r, { key: 'hero', mood: live ? 'wow' : 'scared', look: live ? [0, 0] : [-1, 0.6], arms: [0.5, 0.5], shake: live ? 0 : 2 + 4 * clamp(TT / when('head')) });
+  // the rod rushes at the cheek from the first frame and stops just short
+  const dir = [0.5, -0.87], tip = [hx - 62, hy + 72], gap = lerp(300, 18, EZ.io(clamp(TT / (when('head') + 0.2))));
+  const q = [tip[0] - dir[0] * gap, tip[1] - dir[1] * gap], p = [q[0] - dir[0] * 430, q[1] - dir[1] * 430];
+  rod(p, q, 'r1');
+  if (!live) for (const k of [-1, 0, 1]) gline([[p[0] - 45 + k * 42, p[1] + 20 + k * 22], [p[0] + 5 + k * 42, p[1] - 65 + k * 22]], { key: 'spd' + k, w: 4, col: SK.red, second: false });
+  if (TT >= when('through') - 0.1) { ctx.save(); ctx.setLineDash([16, 12]); gline([tip, [tip[0] + dir[0] * 330, tip[1] + dir[1] * 330]], { key: 'path1', w: 6, col: SK.red, second: false, part: ev(when('through') - 0.1, 0.5) }); ctx.restore(); }
+  if (!live) { handLetter('THIS IS ABOUT', 500, 380, 92, { face: 'marker', col: SK.ink, key: 'h1', reveal: 1 }); handLetter('TO HIT YOU', 500, 510, 116, { face: 'marker', col: SK.red, key: 'h2', reveal: 1 }); }
+  else { handLetter('AND YOU', 500, 380, 92, { face: 'marker', col: SK.ink, key: 'h3', reveal: 1 }); handLetter('LIVE.', 500, 515, 140, { face: 'marker', col: SK.green, key: 'h4', reveal: 1 }); }
+  say([[S[0], ['an iron rod,', 'straight at you.'], [[0, 'iron rod']]], [when('through'), ['through your', 'head.'], [[1, 'head.']]],
+       [when('and'), ['and you will live.'], [[0, 'live.']]]], S[0]);
 },
 // ---- 2. 1848: the job ---------------------------------------------------------------------------
 () => {
@@ -55,7 +54,7 @@ const SCENES = [
   gfill(RK, '#d6cfc2', { key: 'rkf', off: [5, 5], a: clamp(rk) });
   ctx.save(); gclip(RK); ghatch(600, 740, 930, GY, { ang: -0.9, gap: 22, col: SK.graph, w: 1.8, a: 0.35 * clamp(rk), key: 'rkh' }); ctx.restore();
   gline(RK, { key: 'rk', w: 5, part: rk });
-  if (TT >= when('crew')) [[720, '#c9b27c', 0], [840, '#8fa7c2', 1]].forEach(([x, c, i]) => { if (TT >= when('crew') + i * 0.15) {
+  if (TT >= (S[1] + 0.2)) [[720, '#c9b27c', 0], [840, '#8fa7c2', 1]].forEach(([x, c, i]) => { if (TT >= (S[1] + 0.2) + i * 0.15) {
     const top = i ? 752 : 770; person(x, onGround(top, 30), 30, { key: 'crew' + i, shirt: c, hair: 'short', hairCol: '#3b3b3b', mood: 'calm', look: [-1, 0], arms: [-1.2, 0.7] }); } });
   // "pack explosive powder": a keg
   if (TT >= when('powder') - 0.2) {
@@ -65,46 +64,45 @@ const SCENES = [
     handLetter('POWDER', 185, 1060, 40, { face: 'marker', col: SK.red, key: 'pw', reveal: ev(when('powder'), 0.3) });
   }
   // you, tamping with the iron rod into a hole
-  const r = 60, hy = onGround(GY, r), tamp = TT >= when('hole') ? 18 * Math.abs(Math.sin(TT * 5)) : 0;
+  const r = 60, hy = onGround(GY, r), tamp = TT >= (when('powder') + 0.5) ? 18 * Math.abs(Math.sin(TT * 5)) : 0;
   person(430, hy, r, { key: 'hero', mood: 'calm', look: [1, 0.8], arms: [-1.2, 0.9] });
-  gline([[505, GY], [505, GY + 46], [537, GY + 46], [537, GY]], { key: 'hole', w: 4, second: false, part: ev(when('hole') - 0.3, 0.3) });
-  if (TT >= when('iron', 2) - 0.6 || TT >= when('job')) rod([521, hy - 110 + tamp], [521, GY + 30 + tamp], 'r2', ev(when('job'), 0.4));
+  gline([[505, GY], [505, GY + 46], [537, GY + 46], [537, GY]], { key: 'hole', w: 4, second: false, part: ev((when('powder') + 0.5) - 0.3, 0.3) });
+  if (TT >= when('job')) rod([521, hy - 110 + tamp], [521, GY + 30 + tamp], 'r2', ev(when('job'), 0.4));
   if (TT >= when('job')) handLetter('YOUR JOB', 400, 520, 70, { face: 'marker', col: SK.ink, key: 'job', reveal: ev(when('job'), 0.3) });
   pageTag('1848');
-  say([[S[1], ['1848. your crew', 'blasts rock.'], [[1, 'rock.']]], [when('job'), ['pack powder into', 'a hole with a rod.'], [[0, 'powder']]]], S[1]);
+  say([[S[1], ['you are a railroad', 'foreman.'], [[1, 'foreman.']]], [when('job'), ['your job: pack', 'powder into rock.'], [[1, 'powder']]]], S[1]);
 },
 // ---- 3. the explosion -----------------------------------------------------------------------------
 () => {
   sketchPage({ grid: 'dots' }); ground('g3', GY);
-  const r = 100, hx = 540, hy = onGround(GY, r), ex = TT >= when('explodes');
+  const r = 100, hx = 540, hy = onGround(GY, r), boom = when('spark') + 0.45, ex = TT >= boom;
   person(hx, hy, r, { key: 'hero3', mood: ex ? 'scream' : 'calm', look: [0, 0.6], arms: ex ? [0.6, 0.6] : [-1.2, -1.2], shake: ex ? 4 : 0 });
   // "a spark" at the hole, then the blast
   if (TT >= when('spark') && !ex) sparkle(640, GY - 10, 50, ((TT - when('spark')) * 2) % 1, 'spk3', SK.red);
   if (ex) {
-    const k = ev(when('explodes'), 0.3), BL = [];
+    const k = ev(boom, 0.3), BL = [];
     for (let i = 0; i <= 16; i++) { const a = Math.PI + i / 16 * Math.PI, rr = (i % 2 ? 60 : 120) * k; BL.push([660 + Math.cos(a) * rr * 1.6, GY + Math.sin(a) * rr]); }
-    if (TT < when('rod', 3) + 1) { gfill(BL, SK.hilite, { key: 'blf', off: [0, 0], a: 0.9 }); gline(BL, { key: 'bl', w: 4, col: SK.red, second: false }); }
+    if (TT < when('rod', 2) + 1) { gfill(BL, SK.hilite, { key: 'blf', off: [0, 0], a: 0.9 }); gline(BL, { key: 'bl', w: 4, col: SK.red, second: false }); }
   }
   // the rod: in through the left cheek, out the top of the skull, and gone upward
   const P0 = [hx - 40, hy + 55], dir = [0.33, -1], L = 520;
-  if (TT >= when('rod', 3)) {
-    ctx.save(); ctx.setLineDash([14, 12]); gline([[P0[0] - dir[0] * 300, P0[1] - dir[1] * 300 * 0.4], [P0[0] + dir[0] * 330, P0[1] + dir[1] * 330]], { key: 'path3', w: 4, col: SK.red, second: false, part: ev(when('rod', 3), 0.4) }); ctx.restore();
+  if (TT >= when('rod', 2)) {
+    ctx.save(); ctx.setLineDash([14, 12]); gline([[P0[0] - dir[0] * 300, P0[1] - dir[1] * 300 * 0.4], [P0[0] + dir[0] * 330, P0[1] + dir[1] * 330]], { key: 'path3', w: 4, col: SK.red, second: false, part: ev(when('rod', 2), 0.4) }); ctx.restore();
     const fly = EZ.io(ev(when('flies'), 0.8)), off = lerp(-60, 330, fly);
     const a = [P0[0] + dir[0] * off, P0[1] + dir[1] * off], b = [a[0] + dir[0] * L * 0.45, a[1] + dir[1] * L * 0.45];
-    rod([a[0] - dir[0] * L * 0.55, a[1] - dir[1] * L * 0.55], b, 'r3', ev(when('rod', 3), 0.3));
+    rod([a[0] - dir[0] * L * 0.55, a[1] - dir[1] * L * 0.55], b, 'r3', ev(when('rod', 2), 0.3));
   }
   if (TT >= when('cheek')) handLetter('cheek', 290, hy + 80, 46, { col: SK.red, key: 'chk3', reveal: ev(when('cheek'), 0.3) });
   if (TT >= when('skull')) handLetter('skull', 790, hy - 110, 46, { col: SK.red, key: 'skl3', reveal: ev(when('skull'), 0.3) });
-  if (TT >= when('long')) handLetter('over 1 m long', 300, 470, 46, { face: 'marker', col: SK.ink, key: 'm3', reveal: ev(when('long'), 0.3) });
   pageTag('a spark');
-  say([[S[2], ['a spark. the powder', 'explodes.'], [[1, 'explodes.']]], [when('rod', 3), ['the rod flies up', 'through your skull.'], [[1, 'skull.']]]], S[2]);
+  say([[S[2], ['one spark.'], [[0, 'spark.']]], [when('rod', 2), ['the rod flies up', 'through your skull.'], [[1, 'skull.']]]], S[2]);
 },
 // ---- 4. alive, and talking -----------------------------------------------------------------------
 () => {
   sketchPage({ grid: 'dots' }); ground('g4', GY);
   // "it lands far behind you": the rod on the ground with a puff of dust
-  rod([620, GY - 8], [920, GY - 18], 'r4', ev(when('lands') - 0.2, 0.3));
-  if (TT < when('lands') + 1) for (let i = 0; i < 3; i++) graphiteScribble(660 + i * 110, GY - 30, 50, 20, 'dust' + i, { n: 18 });
+  rod([620, GY - 8], [920, GY - 18], 'r4', ev(S[3], 0.3));
+  if (TT < S[3] + 1) for (let i = 0; i < 3; i++) graphiteScribble(660 + i * 110, GY - 30, 50, 20, 'dust' + i, { n: 18 });
   // sitting up in a cart
   const hy = onGround(GY, 56);
   person(290, hy, 56, { key: 'hero', mood: TT >= when('tell') ? 'happy' : 'calm', look: [1, 0], arms: [-1.2, -1.2] });
@@ -118,7 +116,7 @@ const SCENES = [
   if (TT >= when('doctor')) person(760, onGround(GY, 58), 58, { key: 'doc', outfit: 'coat', hair: 'short', hairCol: '#555', glasses: true, mood: 'wow', look: [-1, 0], arms: [-1.2, -1.2] });
   speech(110, 420, 560, 200, ['"here is business', 'enough for you!"'], [300, hy - 80], ev(when('business'), 0.5), 'b4', { size: 46 });
   pageTag('alive');
-  say([[S[3], ['it lands far', 'behind you.'], [[1, 'behind you.']]], [when('minutes'), ['minutes later,', "you're talking."], [[1, 'talking.']]],
+  say([[S[3], ['minutes later,', "you're sitting up."], [[1, 'sitting up.']]],
        [when('tell'), ['you joke with', 'the doctor.'], [[1, 'doctor.']]]], S[3]);
 },
 // ---- 5. no longer Gage --------------------------------------------------------------------------
@@ -127,13 +125,13 @@ const SCENES = [
   const hy = onGround(GY, 66);
   person(240, hy, 66, { key: 'hero', mood: TT >= when('strange') ? 'puzzled' : 'happy', look: [1, 0], arms: [-1.2, -1.2] });
   gline(loopPts(240, hy - 44, 72, 22, 0.05), { key: 'band5', w: 9, col: '#fffdf6', second: false });
-  if (TT < when('writes')) checkMark(240, 560, 1.2, ev(when('heals'), 0.4));
+  if (TT < when('but')) checkMark(240, 560, 1.2, ev(when('heals'), 0.4));
   // "your doctor later writes": the case notes
-  if (TT >= when('writes') - 0.2) {
-    const nt = ev(when('writes') - 0.2, 0.4), NB = sketchBox(440, 420, 480, 380, 8, 0.03);
+  if (TT >= when('but') - 0.2) {
+    const nt = ev(when('but') - 0.2, 0.4), NB = sketchBox(440, 420, 480, 380, 8, 0.03);
     gfill(NB, '#fffdf6', { key: 'nbf', off: [5, 5], a: clamp(nt) }); gline(NB, { closed: true, key: 'nb', w: 5, part: nt });
-    handLetter('case notes, 1868', 680, 480, 36, { col: SK.graph, key: 'cn', reveal: ev(when('writes'), 0.4) });
-    for (let i = 0; i < 3; i++) gpencil([[480, 540 + i * 40], [i === 2 ? 760 : 880, 540 + i * 40]], { key: 'ln' + i, w: 3, a: 0.6, part: ev(when('writes') + 0.3 + i * 0.15, 0.3) });
+    handLetter('case notes, 1868', 680, 480, 36, { col: SK.graph, key: 'cn', reveal: ev(when('but'), 0.4) });
+    for (let i = 0; i < 3; i++) gpencil([[480, 540 + i * 40], [i === 2 ? 760 : 880, 540 + i * 40]], { key: 'ln' + i, w: 3, a: 0.6, part: ev(when('but') + 0.3 + i * 0.15, 0.3) });
     if (TT >= when('longer')) { handLetter('"no longer Gage"', 680, 720, 52, { face: 'marker', col: SK.red, key: 'nlg', reveal: ev(when('no') - 0.1, 0.5) }); }
   }
   // "your friends say something strange"
@@ -144,22 +142,6 @@ const SCENES = [
   pageTag('changed?');
   say([[S[4], ['your body heals.'], [[0, 'heals.']]], [when('but'), ['but your friends say', 'something strange:'], [[1, 'strange:']]],
        [when('no') - 0.3, ['"no longer Gage."'], [[0, 'no longer']]]], S[4]);
-},
-// ---- 6. about 13 pounds, almost 12 more years ----------------------------------------------------
-() => {
-  sketchPage({ grid: 'dots' });
-  handLetter('about 13 lb of iron', 540, 520, 76, { face: 'marker', col: SK.ink, key: 'lb', reveal: ev(S[5] + 0.3, 0.5) });
-  brain(540, 780, 230, 150, 'br', ev(when('front') - 0.4, 0.5), ev(when('front'), 0.5));
-  if (TT >= when('front')) { arrowPencil([[180, 640], [330, 740]], ev(when('front') + 0.3, 0.3), { key: 'far' }); handLetter('front', 180, 620, 46, { col: SK.red, key: 'frl', reveal: ev(when('front'), 0.3) }); }
-  // "you lived for almost twelve more years": a timeline
-  if (TT >= when('lived') - 0.2) {
-    const tl = ev(when('lived') - 0.2, 0.6);
-    gline([[180, 1040], [lerp(180, 900, tl), 1040]], { key: 'tl', w: 6, second: false });
-    for (const [x, s, k] of [[180, '1848', 0], [900, '1860', 1]]) { gline([[x, 1015], [x, 1065]], { key: 'tt' + k, w: 5, second: false, part: ev(when('lived') + k * 0.5, 0.2) }); handLetter(s, x, 1120, 44, { col: SK.ink, key: 'ty' + k, reveal: ev(when('lived') + k * 0.5, 0.3) }); }
-    handLetter('almost 12 more years', 540, 1220, 56, { face: 'marker', col: SK.green, key: 'a12', reveal: ev(when('almost'), 0.5) });
-  }
-  pageTag('the numbers');
-  say([[S[5], ['13 pounds of iron', 'through your brain.'], [[0, '13 pounds']]], [when('and', 3), ['you lived almost', '12 more years.'], [[1, '12 more years.']]]], S[5]);
 },
 // ---- 7. the monster myth -------------------------------------------------------------------------
 () => {
@@ -178,28 +160,28 @@ const SCENES = [
   if (TT >= when('wild')) for (let i = 0; i < 4; i++) graphiteScribble(180 + (i % 2) * 650, 900 + Math.floor(i / 2) * 140, 70, 40, 'wd' + i, { n: 26 });
   stamp('ADDED LATER', 540, 820, when('added'), -0.06, 'sal');
   pageTag('the myth');
-  say([[S[6], ['textbooks turn you', 'into a monster.'], [[1, 'monster.']]], [when('many'), ['most wild details', 'came much later.'], [[1, 'later.']]]], S[6]);
+  say([[S[5], ['textbooks turn you', 'into a monster.'], [[1, 'monster.']]], [when('many'), ['many wild details', 'came much later.'], [[1, 'later.']]]], S[5]);
 },
 // ---- 8. driving a stagecoach in Chile --------------------------------------------------------------
 () => {
   sketchPage({ grid: 'dots' }); ground('g8', GY);
   // "mountain roads"
-  if (TT >= when('mountain') - 0.2) gline([[110, 760], [250, 590], [350, 690], [480, 540], [620, 700], [740, 600], [920, 760]], { key: 'mtn', w: 4, part: ev(when('mountain') - 0.2, 0.6) });
+  if (TT >= (S[6] + 0.3) - 0.2) gline([[110, 760], [250, 590], [350, 690], [480, 540], [620, 700], [740, 600], [920, 760]], { key: 'mtn', w: 4, part: ev((S[6] + 0.3) - 0.2, 0.6) });
   // you on the driver's seat
   const bob = 4 * Math.sin(TT * 7);
   person(470, 760 + bob, 40, { key: 'hero', mood: 'happy', look: [1, 0], arms: [-1.2, 0.2] });
   // the coach
-  const cp = ev(S[7] + 0.3, 0.5), CO = sketchBox(130, 880 + bob, 380, 230, 14, 0.03);
+  const cp = ev(S[6] + 0.3, 0.5), CO = sketchBox(130, 880 + bob, 380, 230, 14, 0.03);
   gfill(CO, '#b98a5a', { key: 'cof', off: [5, 5], a: clamp(cp) }); gline(CO, { closed: true, key: 'co', w: 5, part: cp });
-  drawPencil(closeP(CO), S[7] + 0.3, 0.5);
+  drawPencil(closeP(CO), S[6] + 0.3, 0.5);
   const WN = sketchBox(190, 920 + bob, 200, 100, 8, 0.02);
   gfill(WN, '#fffdf6', { key: 'cwf', off: [0, 0], a: clamp(cp) }); gline(WN, { closed: true, key: 'cw', w: 4, part: cp });
-  if (TT >= when('passengers')) [[245, '#7fa77a'], [335, '#8fa7c2']].forEach(([x, c], i) => person(x, 960 + bob, 24, { key: 'ps' + i, shirt: c, hair: i ? 'short' : 'mop', mood: 'happy', look: [0, 0], arms: [-1.2, -1.2] }));
-  if (TT >= when('passengers')) gfill([[192, 1000 + bob], [388, 1000 + bob], [388, 1018 + bob], [192, 1018 + bob]], '#b98a5a', { key: 'cwc', off: [0, 0] });
+  if (TT >= when('driving')) [[245, '#7fa77a'], [335, '#8fa7c2']].forEach(([x, c], i) => person(x, 960 + bob, 24, { key: 'ps' + i, shirt: c, hair: i ? 'short' : 'mop', mood: 'happy', look: [0, 0], arms: [-1.2, -1.2] }));
+  if (TT >= when('driving')) gfill([[192, 1000 + bob], [388, 1000 + bob], [388, 1018 + bob], [192, 1018 + bob]], '#b98a5a', { key: 'cwc', off: [0, 0] });
   for (const wx of [200, 440]) { const R = loopPts(wx, 1170, 56, 56, 0.06), a = TT * 4; gline(R, { key: 'whl' + wx, w: 5, part: cp }); for (let k = 0; k < 4; k++) gline([[wx, 1170], [wx + Math.cos(a + k * Math.PI / 2) * 50, 1170 + Math.sin(a + k * Math.PI / 2) * 50]], { key: 'sp' + wx + k, w: 3, second: false, a: clamp(cp) }); }
   // "horses"
-  if (TT >= when('horses') - 0.2) {
-    const hp = ev(when('horses') - 0.2, 0.5), gal = Math.sin(TT * 9) * 14;
+  if (TT >= (S[6] + 0.6) - 0.2) {
+    const hp = ev((S[6] + 0.6) - 0.2, 0.5), gal = Math.sin(TT * 9) * 14;
     const BD = loopPts(740, 1020, 120, 52, 0.05);
     gfill(BD, '#a0703c', { key: 'hbf', off: [4, 4], a: clamp(hp) }); gline(BD, { key: 'hb', w: 5, part: hp });
     gline([[830, 990], [880, 900], [930, 910], [915, 950], [870, 960], [850, 1010]], { key: 'hn', w: 5, part: hp });
@@ -209,20 +191,20 @@ const SCENES = [
   }
   if (TT >= when('planning')) { handLetter('planning + self-control', 540, 480, 52, { face: 'marker', col: SK.green, key: 'plan', reveal: ev(when('planning'), 0.5) }); }
   pageTag('chile');
-  say([[S[7], ['you spent years', 'in Chile...'], [[1, 'Chile...']]], [when('driving'), ['...driving a', 'stagecoach.'], [[1, 'stagecoach.']]],
-       [when('takes'), ['that takes planning.'], [[0, 'planning.']]]], S[7]);
+  say([[S[6], ['you spent years', 'in Chile...'], [[1, 'Chile...']]], [when('driving'), ['...driving a', 'stagecoach.'], [[1, 'stagecoach.']]],
+       [when('takes'), ['that takes planning.'], [[0, 'planning.']]]], S[6]);
 },
 // ---- 9. who is the real you? -----------------------------------------------------------------------
 () => {
   sketchPage({ grid: 'dots' }); ground('g9', GY);
-  const real = TT >= when('real') - 0.4 || TT >= when('if');
+  const real = TT >= when('who') - 0.2;
   person(540, onGround(GY, 80), 80, { key: 'hero', mood: real ? 'puzzled' : 'calm', look: [0, -0.6], arms: [-1.2, -1.2] });
   if (!real) {
-    speech(240, 400, 600, 340, [], [540, 860], ev(S[8] + 0.2, 0.3), 'th9');
-    if (TT >= S[8] + 0.3) brain(540, 560, 160, 100, 'br9', ev(S[8] + 0.3, 0.4), 0.6);
+    speech(240, 400, 600, 340, [], [540, 860], ev(S[7] + 0.2, 0.3), 'th9');
+    if (TT >= S[7] + 0.3) brain(540, 560, 160, 100, 'br9', ev(S[7] + 0.3, 0.4), 0.6);
     if (TT >= when('adapted')) arrowPencil(arcPts(540, 570, 230, -2.6, 2.0, 18).map(([x, y]) => [x, y * 0.6 + 230]), ev(when('adapted'), 0.6), { key: 'adp', col: SK.green, w: 5 });
-  } else speech(220, 420, 640, 260, ['who is', 'the real you?'], [540, 860], ev(when('if'), 0.6), 'q9', { face: 'marker', size: 70 });
+  } else speech(220, 420, 640, 260, ['who is', 'the real you?'], [540, 860], ev(when('who'), 0.6), 'q9', { face: 'marker', size: 70 });
   pageTag('your turn');
-  say([[S[8], ['your brain changed', 'you, then adapted.'], [[1, 'adapted.']]], [when('if'), ['so who is', 'the real YOU?'], [[1, 'YOU?']]]], S[8]);
+  say([[S[7], ['your brain changed', 'you. maybe adapted.'], [[1, 'adapted.']]], [when('who'), ['so who is', 'the real YOU?'], [[1, 'YOU?']]]], S[7]);
 },
 ];
