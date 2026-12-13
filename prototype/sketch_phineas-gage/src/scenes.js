@@ -105,19 +105,19 @@ const SCENES = [
   if (TT < S[3] + 1) for (let i = 0; i < 3; i++) graphiteScribble(660 + i * 110, GY - 30, 50, 20, 'dust' + i, { n: 18 });
   // sitting up in a cart
   const hy = onGround(GY, 56);
-  person(290, hy, 56, { key: 'hero', mood: TT >= when('tell') ? 'happy' : 'calm', look: [1, 0], arms: [-1.2, -1.2] });
+  person(290, hy, 56, { key: 'hero', mood: TT >= when('greet') ? 'happy' : 'calm', look: [1, 0], arms: [-1.2, -1.2] });
   gline(loopPts(290, hy - 40, 62, 20, 0.05), { key: 'band', w: 8, col: '#fffdf6', second: false, a: clamp(ev(when('minutes'), 0.3)) });
   const CT = sketchBox(110, 1060, 360, 120, 6, 0.02);
   gfill(CT, '#ecc995', { key: 'ctf', off: [4, 4], a: clamp(ev(when('minutes'), 0.3)) });
   gline(CT, { closed: true, key: 'ct', w: 5, part: ev(when('minutes'), 0.4) });
   for (const wx of [180, 400]) { const R = loopPts(wx, 1190, 38, 38, 0.06); gfill(R, '#b98a5a', { key: 'cw' + wx, off: [0, 0], a: clamp(ev(when('minutes'), 0.3)) }); gline(R, { key: 'cwo' + wx, w: 4, part: ev(when('minutes'), 0.4) }); }
-  if (TT >= when('minutes') && TT < when('tell')) handLetter('minutes later...', 290, 560, 52, { col: SK.graph, key: 'ml', reveal: ev(when('minutes'), 0.4) });
+  if (TT >= when('minutes') && TT < when('greet')) handLetter('minutes later...', 290, 560, 52, { col: SK.graph, key: 'ml', reveal: ev(when('minutes'), 0.4) });
   // the doctor arrives
   if (TT >= when('doctor')) person(760, onGround(GY, 58), 58, { key: 'doc', outfit: 'coat', hair: 'short', hairCol: '#555', glasses: true, mood: 'wow', look: [-1, 0], arms: [-1.2, -1.2] });
   speech(110, 420, 560, 200, ['"here is business', 'enough for you!"'], [300, hy - 80], ev(when('business'), 0.5), 'b4', { size: 46 });
   pageTag('alive');
   say([[S[3], ['minutes later,', "you're sitting up."], [[1, 'sitting up.']]],
-       [when('tell'), ['you joke with', 'the doctor.'], [[1, 'doctor.']]]], S[3]);
+       [when('greet'), ['you joke with', 'the doctor.'], [[1, 'doctor.']]]], S[3]);
 },
 // ---- 5. no longer Gage --------------------------------------------------------------------------
 () => {

@@ -14,7 +14,10 @@
       ],
       "twist": "The famous 38 witnesses were exaggerated, but the lab result held: a crowd makes each person less likely to act.",
       "ending_question": "If you're one of many, will you be the one who moves?",
-      "sources": ["Darley, J. M., & Latane, B. (1968). Bystander intervention in emergencies. JPSP 8(4).", "New York Times editor's note on the Genovese story (2016)."]
+      "sources": [
+        "Darley, J. M., & Latane, B. (1968). Bystander intervention in emergencies. JPSP 8(4).",
+        "New York Times editor's note on the Genovese story (2016)."
+      ]
     },
     {
       "slug": "little-albert",
@@ -29,7 +32,9 @@
       ],
       "twist": "Fear can be learned in days, and the researchers never undid it. Today this study is a lesson in research ethics.",
       "ending_question": "Which of your fears did you learn, and could you unlearn it?",
-      "sources": ["Watson, J. B., & Rayner, R. (1920). Conditioned emotional reactions. J Experimental Psychology 3(1)."]
+      "sources": [
+        "Watson, J. B., & Rayner, R. (1920). Conditioned emotional reactions. J Experimental Psychology 3(1)."
+      ]
     },
     {
       "slug": "marshmallow",
@@ -43,7 +48,11 @@
       ],
       "twist": "Waiting wasn't pure willpower: it was also about trust and circumstances. Kids who had reason to trust the adult waited longer (Kidd et al., 2013).",
       "ending_question": "Is it willpower, or do you just not trust that the second marshmallow will come?",
-      "sources": ["Mischel, W., Shoda, Y., & Rodriguez, M. L. (1989). Delay of gratification in children. Science 244.", "Watts, T. W., Duncan, G. J., & Quan, H. (2018). Psychological Science 29(7).", "Kidd, C., Palmeri, H., & Aslin, R. N. (2013). Rational snacking. Cognition 126(1)."]
+      "sources": [
+        "Mischel, W., Shoda, Y., & Rodriguez, M. L. (1989). Delay of gratification in children. Science 244.",
+        "Watts, T. W., Duncan, G. J., & Quan, H. (2018). Psychological Science 29(7).",
+        "Kidd, C., Palmeri, H., & Aslin, R. N. (2013). Rational snacking. Cognition 126(1)."
+      ]
     },
     {
       "slug": "robbers-cave",
@@ -57,7 +66,9 @@
       ],
       "twist": "Contact alone didn't fix the hate. Working together on a shared goal did.",
       "ending_question": "Who is your 'other group', and what goal could you share?",
-      "sources": ["Sherif, M., Harvey, O. J., White, B. J., Hood, W. R., & Sherif, C. W. (1961). Intergroup Conflict and Cooperation: The Robbers Cave Experiment."]
+      "sources": [
+        "Sherif, M., Harvey, O. J., White, B. J., Hood, W. R., & Sherif, C. W. (1961). Intergroup Conflict and Cooperation: The Robbers Cave Experiment."
+      ]
     },
     {
       "slug": "phineas-gage",
@@ -71,7 +82,10 @@
       ],
       "twist": "The famous 'he became a monster' story grew over time. His later life suggests the brain can adapt.",
       "ending_question": "If your personality can change with your brain, who is the real you?",
-      "sources": ["Harlow, J. M. (1868). Recovery from the passage of an iron bar through the head.", "Macmillan, M. (2000). An Odd Kind of Fame: Stories of Phineas Gage."]
+      "sources": [
+        "Harlow, J. M. (1868). Recovery from the passage of an iron bar through the head.",
+        "Macmillan, M. (2000). An Odd Kind of Fame: Stories of Phineas Gage."
+      ]
     },
     {
       "slug": "patient-hm",
@@ -85,7 +99,10 @@
       ],
       "twist": "Memory isn't one thing: his hands learned what his mind could not remember.",
       "ending_question": "What do you remember with your body that your mind has forgotten?",
-      "sources": ["Scoville, W. B., & Milner, B. (1957). Loss of recent memory after bilateral hippocampal lesions.", "Corkin, S. (2013). Permanent Present Tense."]
+      "sources": [
+        "Scoville, W. B., & Milner, B. (1957). Loss of recent memory after bilateral hippocampal lesions.",
+        "Corkin, S. (2013). Permanent Present Tense."
+      ]
     },
     {
       "slug": "bobo-doll",
@@ -99,7 +116,9 @@
       ],
       "twist": "Nobody told them to hit. They learned it just by watching.",
       "ending_question": "Who is watching you, and what are they learning?",
-      "sources": ["Bandura, A., Ross, D., & Ross, S. A. (1961). Transmission of aggression through imitation of aggressive models. J Abnormal & Social Psychology 63(3)."]
+      "sources": [
+        "Bandura, A., Ross, D., & Ross, S. A. (1961). Transmission of aggression through imitation of aggressive models. J Abnormal & Social Psychology 63(3)."
+      ]
     },
     {
       "slug": "pygmalion",
@@ -113,7 +132,10 @@
       ],
       "twist": "Nothing changed in the children: only in what the teacher expected.",
       "ending_question": "Whose expectations are you living up to, or down to?",
-      "sources": ["Rosenthal, R., & Jacobson, L. (1968). Pygmalion in the Classroom.", "Jussim, L., & Harber, K. D. (2005). Teacher expectations and self-fulfilling prophecies. PSPR 9(2)."]
+      "sources": [
+        "Rosenthal, R., & Jacobson, L. (1968). Pygmalion in the Classroom.",
+        "Jussim, L., & Harber, K. D. (2005). Teacher expectations and self-fulfilling prophecies. PSPR 9(2)."
+      ]
     },
     {
       "slug": "car-crash-memory",
@@ -176,6 +198,73 @@
       "ending_question": "What have you talked yourself into liking, just because you already said you did?",
       "sources": [
         "Festinger, L., & Carlsmith, J. M. (1959). Cognitive consequences of forced compliance. Journal of Abnormal and Social Psychology, 58(2), 203-210."
+      ]
+    },
+    {
+      "slug": "jam-choice",
+      "title": "Too Many Jams (Iyengar & Lepper, 2000)",
+      "angle": "You walk past a tasting table piled with jam. Twenty-four flavours. You stop. You taste. And you walk away with nothing.",
+      "facts": [
+        "2000, a grocery store in Menlo Park, California: Sheena Iyengar and Mark Lepper set up a tasting booth with either 24 jams or 6 jams on different days.",
+        "About 60% of passing shoppers stopped at the big 24-jam display, versus about 40% at the small 6-jam display.",
+        "But only about 3% of those who stopped at the big display bought a jar, versus about 30% at the small display."
+      ],
+      "twist": "More choice drew more people in, but far fewer of them chose anything. And later: a big 2010 meta-analysis of 50 studies found the average 'choice overload' effect was close to zero, so it seems to appear only in some situations.",
+      "ending_question": "Where in your life are too many options stopping you from choosing anything at all?",
+      "sources": [
+        "Iyengar, S. S., & Lepper, M. R. (2000). When choice is demotivating: Can one desire too much of a good thing? Journal of Personality and Social Psychology, 79(6), 995-1006.",
+        "Scheibehenne, B., Greifeneder, R., & Todd, P. M. (2010). Can there ever be too many options? A meta-analytic review of choice overload. Journal of Consumer Research, 37(3), 409-425."
+      ]
+    },
+    {
+      "slug": "unskilled-unaware",
+      "title": "Unskilled and Unaware (Kruger & Dunning, 1999)",
+      "angle": "You just finished a logic test. You feel good about it. Better than most people in the room, you'd guess.",
+      "facts": [
+        "1999, Cornell University: Justin Kruger and David Dunning tested students on logical reasoning, grammar and humour, then asked them to guess how they did compared with their classmates.",
+        "Students who scored in the bottom quarter on the logic test, on average around the 12th percentile, guessed they were around the 62nd percentile.",
+        "Top scorers tended to slightly underestimate how well they had done compared with others.",
+        "When low scorers were given a short training in logic, they became better at judging their own performance."
+      ],
+      "twist": "The skills you need to do something well are often the same skills you need to notice you're doing it badly. Later researchers argue part of the pattern is a statistical effect, so the size of the effect is debated.",
+      "ending_question": "What is one thing you were sure you were good at, until you learned more about it?",
+      "sources": [
+        "Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121-1134.",
+        "Ehrlinger, J., Johnson, K., Banner, M., Dunning, D., & Kruger, J. (2008). Why the unskilled are unaware. Organizational Behavior and Human Decision Processes, 105(1), 98-121."
+      ]
+    },
+    {
+      "slug": "cloth-mother",
+      "title": "The Cloth Mother (Harlow, 1958)",
+      "angle": "You're a baby monkey. One 'mother' is made of cold wire and holds a bottle of milk. The other is soft cloth and has no food at all.",
+      "facts": [
+        "1950s, University of Wisconsin: Harry Harlow raised infant rhesus monkeys with two artificial 'mothers', one of bare wire mesh and one covered in soft terry cloth.",
+        "For some infants only the wire mother gave milk; for others only the cloth mother did.",
+        "Even when the wire mother was the one that fed them, the infants spent most of their time clinging to the cloth mother, going to the wire one mainly to feed.",
+        "When frightened by a strange object, the infants ran to the cloth mother for comfort."
+      ],
+      "twist": "At the time, many experts thought babies love their mothers mainly because mothers feed them. Harlow showed comfort and touch mattered far more. The studies are also remembered as ethically troubling, which helped change the rules for animal research.",
+      "ending_question": "Who in your life is your 'cloth mother', the one you run to when you're scared?",
+      "sources": [
+        "Harlow, H. F. (1958). The nature of love. American Psychologist, 13(12), 673-685.",
+        "Harlow, H. F., & Zimmermann, R. R. (1959). Affectional responses in the infant monkey. Science, 130(3373), 421-432."
+      ]
+    },
+    {
+      "slug": "shout-together",
+      "title": "Shouting Together (Latane, Williams & Harkins, 1979)",
+      "angle": "You're blindfolded, wearing headphones, told to shout as loud as you can with five other people. You give it everything. Or so you think.",
+      "facts": [
+        "1979, Ohio State University: Bibb Latane, Kipling Williams and Stephen Harkins had students clap and shout as loudly as they could, alone or in groups.",
+        "Blindfolds and headphones with noise meant students could not see or hear the others.",
+        "In 'pseudo-groups' a student shouted alone but believed others were shouting too.",
+        "Students who believed five others were shouting with them produced roughly a third less noise than when they knew they were alone."
+      ],
+      "twist": "Nobody was there to slack off with. Just believing you're part of a group made people put in less effort, without noticing. The authors called it social loafing; it echoes Ringelmann's rope-pulling studies from the 1880s-1910s.",
+      "ending_question": "In which group project do you quietly pull a little less, because someone else will?",
+      "sources": [
+        "Latane, B., Williams, K., & Harkins, S. (1979). Many hands make light the work: The causes and consequences of social loafing. Journal of Personality and Social Psychology, 37(6), 822-832.",
+        "Ingham, A. G., Levinger, G., Graves, J., & Peckham, V. (1974). The Ringelmann effect: Studies of group size and group performance. Journal of Experimental Social Psychology, 10(4), 371-384."
       ]
     }
   ]
