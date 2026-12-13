@@ -1,0 +1,713 @@
+{
+ "title": "Little Albert: The Baby Who Was Taught to Fear",
+ "kind": "long",
+ "youtube": {
+  "title": "They Taught a Baby to Fear. What Happened to Him? Little Albert (Full Story)",
+  "description": "You're nine months old. They show you a soft white rat, and you reach for it. Then a hammer hits a steel bar behind your head.\n\nThis is the full story of John B. Watson and Rosalie Rayner's 'Little Albert' experiment (1920): how a baby was taught to fear a rat in seven pairings, how the fear seemed to spread to furry things, why it was never removed, how textbooks turned it into a myth, and the 90-year search for who Albert really was (Douglas Merritte or Albert Barger?).\n\nWhat's one fear YOU think you learned? Tell me in the comments.\n\n{chapters}\n\nSources:\n- Watson, J. B., & Rayner, R. (1920). Conditioned emotional reactions. Journal of Experimental Psychology, 3(1), 1-14.\n- Watson, J. B. (1924/1925). Behaviorism. People's Institute / Norton.\n- Jones, M. C. (1924). A laboratory study of fear: The case of Peter. Pedagogical Seminary, 31, 308-315.\n- Harris, B. (1979). Whatever happened to Little Albert? American Psychologist, 34(2), 151-160.\n- Beck, H. P., Levinson, S., & Irons, G. (2009). Finding Little Albert. American Psychologist, 64(7), 605-614.\n- Fridlund, A. J., Beck, H. P., Goldie, W. D., & Irons, G. (2012). Little Albert: A neurologically impaired child. History of Psychology, 15(4), 302-327.\n- Powell, R. A., Digdon, N., Harris, B., & Smithson, C. (2014). Correcting the record on Watson, Rayner, and Little Albert: Albert Barger as 'psychology's lost boy'. American Psychologist, 69(6), 600-611.\n\n#psychology #littlealbert #fear #psychologyexperiment #mindset",
+  "tags": [
+   "little albert experiment",
+   "john b watson",
+   "classical conditioning",
+   "psychology",
+   "history of psychology",
+   "psychology experiment",
+   "behaviorism",
+   "fear",
+   "unethical experiments",
+   "mindshift productivity"
+  ]
+ },
+ "sources": [
+  "Watson & Rayner (1920) J Exp Psych 3(1): baseline at 8 months 26 days, no fear of white rat, rabbit, dog, monkey, masks, cotton wool, burning newspapers; noise = hammer on a suspended steel bar (4 ft); crying on the third stroke; conditioning from 11 months 3 days: 2 pairings, then 5 more a week later (7 total); rat alone -> crying and crawling away; 5 days later fear of rabbit, dog, sealskin coat, cotton wool, Santa Claus mask, Watson's hair, not blocks; weaker in a new room, refreshed; still present about a month later; thumb-sucking blocked fear and was removed for tests; 'Albert was taken from the hospital the day the above tests were made'.",
+  "Watson (1924/1925) Behaviorism: 'Give me a dozen healthy infants...'.",
+  "Watson resigned from Johns Hopkins in 1920 after his affair with Rayner became public; married her and moved into advertising (J. Walter Thompson).",
+  "Harris (1979) American Psychologist: textbook distortions (fear of teddy bear, white glove, mother's fur, claims of deconditioning); researchers knew in advance Albert would leave; later 1930s attempts to replicate conditioning in infants had mixed or failed results.",
+  "Jones (1924): Peter's fear of a rabbit reduced by bringing the rabbit closer while he ate; Jones later called the 'mother of behavior therapy' (Wolpe).",
+  "Beck, Levinson & Irons (2009): identified Albert as Douglas Merritte (died 1925, aged 6, hydrocephalus). Fridlund et al. (2012): argued Douglas was neurologically impaired.",
+  "Powell, Digdon, Harris & Smithson (2014): Albert Barger (William Albert Barger/Martin, 1919-2007) fits better (name, weight); a relative recalled he disliked animals, especially dogs. Identity still debated; hedged in narration."
+ ],
+ "thumbnail": {
+  "text": "TAUGHT TO FEAR",
+  "scene": 11
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "text": [
+    "Taught",
+    "to Fear"
+   ],
+   "sub": "Baltimore, 1920",
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "happy"
+    }
+   ],
+   "say": "You're nine months old, and a scientist is about to teach you to be afraid of something you love. It's one of the most famous experiments in psychology. And much of what you've heard about it is wrong."
+  },
+  {
+   "tag": "The baby",
+   "who": {
+    "shirt": "terra",
+    "mood": "calm"
+   },
+   "text": [
+    "Harriet Lane Home",
+    "Johns Hopkins",
+    "Baltimore"
+   ],
+   "side": "left",
+   "props": [
+    "eye"
+   ],
+   "say": "It's nineteen nineteen. You live in the Harriet Lane Home, a hospital for children at Johns Hopkins University in Baltimore. Your mother works there as a wet nurse, feeding other people's babies."
+  },
+  {
+   "type": "list",
+   "heading": "The report calls you",
+   "items": [
+    {
+     "text": "'Albert B.'",
+     "at": "called"
+    },
+    {
+     "text": "healthy",
+     "at": "healthy"
+    },
+    {
+     "text": "'stolid and unemotional'",
+     "at": "stolid"
+    },
+    {
+     "text": "almost never crying",
+     "at": "cry"
+    }
+   ],
+   "say": "In the scientific report, you are called Albert B. The researchers describe you as healthy, and as stolid and unemotional. They say they almost never saw you cry."
+  },
+  {
+   "who": [
+    {
+     "outfit": "coat",
+     "shirt": "grey",
+     "hair": "short",
+     "mood": "calm",
+     "name": "Watson"
+    },
+    {
+     "shirt": "green",
+     "hair": "mop",
+     "mood": "calm",
+     "name": "Rayner"
+    }
+   ],
+   "say": "The researchers are John B. Watson, one of the most famous psychologists in America, and his graduate student, Rosalie Rayner. Watson founded behaviorism, the idea that psychology should study only what people actually do."
+  },
+  {
+   "type": "quote",
+   "quote": [
+    "Give me a dozen",
+    "healthy infants...",
+    "and I'll guarantee",
+    "to train any one."
+   ],
+   "who": "John B. Watson, Behaviorism",
+   "say": "Watson believed almost everything about a person is learned. He later boasted: give me a dozen healthy infants, and I'll guarantee to train any one of them to become any type of specialist I might select."
+  },
+  {
+   "tag": "The test",
+   "type": "list",
+   "heading": "No fear of any of it",
+   "items": [
+    {
+     "text": "a white rat",
+     "at": "rat"
+    },
+    {
+     "text": "a rabbit and a dog",
+     "at": "rabbit"
+    },
+    {
+     "text": "masks, cotton wool",
+     "at": "masks"
+    },
+    {
+     "text": "burning newspaper",
+     "at": "burning"
+    }
+   ],
+   "say": "At about nine months old, you're tested. They show you a white rat, a rabbit, a dog, a monkey, masks, cotton wool, even burning newspaper. You're curious. You reach out. No fear at all."
+  },
+  {
+   "type": "stamp",
+   "stamp": "BANG",
+   "text": [
+    "A steel bar,",
+    "struck with a hammer."
+   ],
+   "at": "bang",
+   "say": "Then, while you're looking away, someone strikes a long steel bar with a hammer, right behind your head. Bang. You jump. Your lip trembles. On the third strike, you burst into tears."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled"
+   },
+   "text": [
+    "Can a fear",
+    "be taught?"
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "question"
+   ],
+   "say": "Now Watson has his question. If a loud noise frightens a baby, can that fear be attached to something harmless? Can fear be taught, like a lesson?"
+  },
+  {
+   "tag": "The conditioning",
+   "who": {
+    "shirt": "terra",
+    "mood": "happy",
+    "arms": [
+     0.3,
+     0.3
+    ]
+   },
+   "text": [
+    "Eleven months old.",
+    "The white rat",
+    "is back."
+   ],
+   "side": "left",
+   "say": "Two months later, at eleven months old, you're placed on a mattress on a table. The white rat is brought back. You remember it. You reach for it, happily."
+  },
+  {
+   "type": "list",
+   "heading": "The first session",
+   "items": [
+    {
+     "text": "You touch the rat",
+     "at": "touches"
+    },
+    {
+     "text": "BANG",
+     "at": "struck"
+    },
+    {
+     "text": "You fall forward",
+     "at": "fall"
+    },
+    {
+     "text": "Again: you whimper",
+     "at": "whimper"
+    }
+   ],
+   "say": "Just as your hand touches it, the bar is struck behind you. You jump and fall forward, burying your face in the mattress. They do it again. This time, you start to whimper."
+  },
+  {
+   "type": "timeline",
+   "items": [
+    {
+     "when": "Week 1",
+     "what": "rat + bang, twice",
+     "at": "wait"
+    },
+    {
+     "when": "Week 2",
+     "what": "five more times",
+     "at": "times"
+    },
+    {
+     "when": "Total",
+     "what": "seven pairings",
+     "at": "total"
+    }
+   ],
+   "props": [
+    "clock"
+   ],
+   "say": "Then they wait a week, to see what sticks. When you come back, they do it five more times. Rat and bang. Rat and bang. Seven pairings in total, across two sessions."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "scream",
+    "shake": true
+   },
+   "text": [
+    "No noise.",
+    "Just the rat.",
+    "You cry."
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "exclaim"
+   ],
+   "say": "Then they show you the rat alone. No noise at all. The moment you see it, you cry, turn away, and crawl off so fast that they barely catch you before you reach the edge of the table."
+  },
+  {
+   "type": "stat",
+   "big": "7",
+   "label": [
+    "pairings, and a baby",
+    "fears a white rat"
+   ],
+   "filled": 7,
+   "col": "red",
+   "say": "Seven pairings. That was all it took, at least according to the report. A baby who had happily reached for a rat now cried at the sight of it. Watson called it a conditioned emotional response."
+  },
+  {
+   "tag": "It spreads",
+   "type": "list",
+   "heading": "Five days later",
+   "items": [
+    {
+     "text": "a rabbit: tears",
+     "at": "rabbit"
+    },
+    {
+     "text": "a dog",
+     "at": "dog"
+    },
+    {
+     "text": "a fur coat, cotton wool",
+     "at": "coat"
+    },
+    {
+     "text": "a Santa Claus mask",
+     "at": "santa"
+    }
+   ],
+   "say": "Five days later, they test other things. A rabbit makes you cry. A dog upsets you. A sealskin coat, cotton wool, and even a Santa Claus mask make you pull away."
+  },
+  {
+   "who": [
+    {
+     "outfit": "coat",
+     "shirt": "grey",
+     "hair": "short",
+     "mood": "happy",
+     "name": "Watson",
+     "say": "Touch my hair?"
+    },
+    {
+     "shirt": "terra",
+     "mood": "scared",
+     "name": "you"
+    }
+   ],
+   "say": "Watson even leans in and offers you his hair to touch. You pull back. Your toy blocks, though, you still play with happily. The fear seems to have spread to furry things, but not to everything."
+  },
+  {
+   "type": "timeline",
+   "items": [
+    {
+     "when": "11 months",
+     "what": "a new room: fear is weaker",
+     "at": "room"
+    },
+    {
+     "when": "more bangs",
+     "what": "the fear is refreshed",
+     "at": "refresh"
+    },
+    {
+     "when": "1 year",
+     "what": "rat, coat, mask: still upset",
+     "at": "month"
+    }
+   ],
+   "say": "They keep testing. In a different, bigger room, your reactions are weaker, so they refresh the fear with more bangs. A month later, at just over a year old, the rat, the coat and the mask still upset you."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "calm"
+   },
+   "text": [
+    "The thumb",
+    "in your mouth"
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "eye"
+   ],
+   "say": "Here's a detail most textbooks skip. According to the report, whenever you got upset, you put your thumb in your mouth and calmed down. To record the fear, the researchers had to pull your thumb out."
+  },
+  {
+   "tag": "The ending",
+   "type": "quote",
+   "quote": [
+    "Albert was taken",
+    "from the hospital",
+    "the day the above",
+    "tests were made."
+   ],
+   "who": "Watson and Rayner, 1920",
+   "say": "And then, the experiment simply stops. The report says you were taken from the hospital on the day of the last tests. So the fear was never removed. You went home with it."
+  },
+  {
+   "who": {
+    "outfit": "coat",
+    "shirt": "grey",
+    "hair": "short",
+    "mood": "calm",
+    "name": "Watson"
+   },
+   "text": [
+    "They knew",
+    "he would leave."
+   ],
+   "punch": true,
+   "side": "right",
+   "props": [
+    "clock"
+   ],
+   "say": "Historians later pointed out that Watson and Rayner knew in advance that you would be leaving. In the paper they even listed ways the fear might be removed, like sweets or slowly getting used to the animals. They never tried."
+  },
+  {
+   "type": "timeline",
+   "items": [
+    {
+     "when": "1920",
+     "what": "the paper is published",
+     "at": "published"
+    },
+    {
+     "when": "1920",
+     "what": "Watson is forced out",
+     "at": "forced"
+    },
+    {
+     "when": "soon after",
+     "what": "he marries Rayner",
+     "at": "marries"
+    },
+    {
+     "when": "later",
+     "what": "a career in advertising",
+     "at": "advertising"
+    }
+   ],
+   "props": [
+    "book"
+   ],
+   "say": "The paper is published in nineteen twenty. That same year, Watson's affair with Rosalie Rayner becomes a public scandal, and he's forced out of Johns Hopkins. He marries her, and builds a new career in advertising."
+  },
+  {
+   "type": "title",
+   "text": [
+    "Who was",
+    "Albert?"
+   ],
+   "sub": "a mystery for ninety years",
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "puzzled"
+    }
+   ],
+   "say": "And you, Albert, disappear. For about ninety years, nobody knows who you were, what happened to you, or whether you feared furry things for the rest of your life."
+  },
+  {
+   "tag": "The myth",
+   "type": "list",
+   "heading": "What retellings added",
+   "items": [
+    {
+     "text": "a teddy bear",
+     "at": "teddy"
+    },
+    {
+     "text": "a white glove",
+     "at": "glove"
+    },
+    {
+     "text": "his mother's fur",
+     "at": "mother's"
+    },
+    {
+     "text": "'Watson cured him'",
+     "at": "cured"
+    }
+   ],
+   "say": "Meanwhile, the story grows. In nineteen seventy-nine, historian Ben Harris showed how textbooks had changed it. Some said your fear spread to a teddy bear, a white glove, or your mother's fur. Some even claimed Watson cured you."
+  },
+  {
+   "type": "stamp",
+   "stamp": "MYTH",
+   "text": [
+    "Not in the",
+    "original report."
+   ],
+   "at": "myth",
+   "say": "This is how a myth is born. None of that is in the original report. Each retelling made one messy experiment, with one baby, cleaner and more convincing than the evidence ever was."
+  },
+  {
+   "type": "list",
+   "heading": "The problems",
+   "items": [
+    {
+     "text": "One baby",
+     "at": "baby"
+    },
+    {
+     "text": "No comparison child",
+     "at": "comparison"
+    },
+    {
+     "text": "Fear judged by eye",
+     "at": "measure"
+    },
+    {
+     "text": "A thumb pulled out",
+     "at": "standards"
+    }
+   ],
+   "say": "And the evidence itself is thin. There was one baby, no comparison child, and no clear measure of fear, only the researchers' own descriptions. By today's standards, it barely counts as a result."
+  },
+  {
+   "type": "versus",
+   "left": {
+    "head": "Watson, 1920",
+    "items": [
+     "fear learned fast",
+     "spreads to fur"
+    ]
+   },
+   "right": {
+    "head": "Later tries",
+    "items": [
+     "mixed results",
+     "some failed"
+    ]
+   },
+   "say": "When other researchers in the nineteen thirties tried to condition fear in babies in similar ways, the results were mixed, and some attempts failed. A frightening noise doesn't stick to just anything."
+  },
+  {
+   "tag": "Who was Albert?",
+   "type": "title",
+   "text": [
+    "The search",
+    "for Albert"
+   ],
+   "sub": "Hall Beck, 2009",
+   "who": [
+    {
+     "outfit": "coat",
+     "shirt": "white",
+     "hair": "mop",
+     "glasses": true,
+     "mood": "puzzled"
+    }
+   ],
+   "say": "Then, in two thousand nine, psychologist Hall Beck and his students went looking for you. They searched hospital records, old census data, and the film Watson had shot of the experiment."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "calm",
+    "name": "Douglas?"
+   },
+   "text": [
+    "Douglas Merritte",
+    "died aged six"
+   ],
+   "punch": true,
+   "side": "left",
+   "say": "Their answer was Douglas Merritte, the son of a wet nurse at the hospital. Then came the sad part. Douglas developed hydrocephalus, fluid on the brain, and died in nineteen twenty-five, aged six."
+  },
+  {
+   "type": "stamp",
+   "stamp": "HEALTHY?",
+   "text": [
+    "A 2012 claim:",
+    "not a healthy baby"
+   ],
+   "at": "impaired",
+   "say": "In twenty twelve, some of the same researchers went further. They argued Douglas may have been neurologically impaired from birth. If so, Watson had described a sick baby as healthy."
+  },
+  {
+   "tag": "The twist",
+   "type": "versus",
+   "left": {
+    "head": "Douglas Merritte",
+    "items": [
+     "died aged 6",
+     "possibly impaired"
+    ]
+   },
+   "right": {
+    "head": "Albert Barger",
+    "items": [
+     "same hospital",
+     "born the same time"
+    ]
+   },
+   "say": "But in twenty fourteen, psychologists Russell Powell and Nancy Digdon found another baby. Albert Barger, also the son of a wet nurse at the same hospital, born at almost the same time."
+  },
+  {
+   "type": "list",
+   "heading": "Why Albert Barger fits",
+   "items": [
+    {
+     "text": "First name: Albert",
+     "at": "actually"
+    },
+    {
+     "text": "Surname: B...",
+     "at": "surname"
+    },
+    {
+     "text": "Weight fits the report",
+     "at": "weight"
+    }
+   ],
+   "props": [
+    "book"
+   ],
+   "say": "His first name was actually Albert. His surname began with B, like Albert B. in the report. And his recorded weight fit the report better. Many historians now think he was the real Little Albert, though some still disagree."
+  },
+  {
+   "type": "stat",
+   "big": "87",
+   "label": [
+    "Albert Barger's",
+    "age at death, 2007"
+   ],
+   "filled": 60,
+   "say": "If so, you didn't die young. You lived a long, ordinary life and died in two thousand seven, aged eighty-seven, probably without ever knowing you were the most famous baby in psychology."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled"
+   },
+   "text": [
+    "He never",
+    "liked dogs."
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "question"
+   ],
+   "say": "One relative remembered that you never liked animals, especially dogs. Was it the rat and the hammer? Nobody can say. It's a small, haunting detail, and it proves nothing either way."
+  },
+  {
+   "tag": "What it means",
+   "type": "list",
+   "heading": "Little Peter, 1924",
+   "items": [
+    {
+     "text": "Afraid of rabbits",
+     "at": "afraid"
+    },
+    {
+     "text": "A rabbit, a bit closer",
+     "at": "closer"
+    },
+    {
+     "text": "...while he eats",
+     "at": "ate"
+    }
+   ],
+   "say": "The real legacy came a few years later. Mary Cover Jones, a student who heard Watson speak, worked with a toddler named Peter who was afraid of rabbits. She brought a rabbit a little closer while he ate."
+  },
+  {
+   "type": "stamp",
+   "stamp": "UNLEARN",
+   "text": [
+    "What is learned",
+    "can be unlearned."
+   ],
+   "at": "unlearned",
+   "say": "Peter's fear faded. If fear could be learned, it could also be unlearned. That idea later fed into modern treatments for phobias, and Jones became known as the mother of behavior therapy."
+  },
+  {
+   "type": "list",
+   "heading": "The real lessons",
+   "items": [
+    {
+     "text": "Fear can be learned",
+     "at": "learned"
+    },
+    {
+     "text": "It spreads to look-alikes",
+     "at": "spread"
+    },
+    {
+     "text": "It can be unlearned",
+     "at": "unlearned"
+    },
+    {
+     "text": "Famous isn't proven",
+     "at": "famous"
+    }
+   ],
+   "props": [
+    "bulb"
+   ],
+   "say": "So what does the story really teach? Fear can be learned, sometimes quickly. It can spread to things that look similar. It can be unlearned. And a famous result is not the same as a proven one."
+  },
+  {
+   "type": "versus",
+   "left": {
+    "head": "In the lab",
+    "items": [
+     "a white rat",
+     "a loud bang"
+    ]
+   },
+   "right": {
+    "head": "In your life",
+    "items": [
+     "a teacher who yelled",
+     "one rough flight"
+    ]
+   },
+   "say": "Some of your own fears may have started the same way. A bad moment paired with something harmless. A teacher who yelled. One rough flight. Your brain linked them, without asking you first."
+  },
+  {
+   "type": "stamp",
+   "stamp": "NO",
+   "text": [
+    "Today, this study",
+    "would not be allowed."
+   ],
+   "at": "allow",
+   "say": "And remember, the baby never got a choice. Today, no ethics board would allow this study. Researchers must protect the people they study, especially children, who can't say no."
+  },
+  {
+   "tag": "You",
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled"
+   },
+   "text": [
+    "What fear",
+    "did you learn?"
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "question"
+   ],
+   "say": "So here's my question for you. What's one fear you have that you think you learned, maybe from a single moment you barely remember? Tell me in the comments."
+  },
+  {
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "happy",
+     "name": "you"
+    }
+   ],
+   "say": "And if you want the full story behind the next famous experiment, including the parts the textbooks leave out, subscribe. Thanks for watching, and see you next Sunday."
+  }
+ ]
+}
