@@ -1,0 +1,620 @@
+{
+ "title": "The Marshmallow Test: The Full Story",
+ "kind": "long",
+ "youtube": {
+  "title": "Can One Marshmallow Predict Your Life? The Marshmallow Test (Full Story)",
+  "description": "You're four. One marshmallow, one bell, and a promise: wait, and you get two. For decades this little test was sold as a crystal ball for your whole future.\n\nThis is the full story of Walter Mischel's marshmallow test at Stanford's Bing Nursery School: the clever tricks children used to wait, the famous follow-ups, and what bigger studies found later. A 2018 study of 900+ children found a much weaker link once family background was considered, a 2012 study showed that trust in the promise changes how long children wait, and the original children showed essentially no link at age 46.\n\nWould YOU have rung the bell, or waited for two? Tell me in the comments.\n\n{chapters}\n\nSources:\n- Mischel, W., Ebbesen, E. B., & Zeiss, A. R. (1972). Cognitive and attentional mechanisms in delay of gratification. Journal of Personality and Social Psychology, 21(2), 204-218.\n- Mischel, W., & Baker, N. (1975). Cognitive appraisals and transformations in delay behavior. Journal of Personality and Social Psychology, 31(2), 254-261.\n- Shoda, Y., Mischel, W., & Peake, P. K. (1990). Predicting adolescent cognitive and self-regulatory competencies from preschool delay of gratification. Developmental Psychology, 26(6), 978-986.\n- Casey, B. J., et al. (2011). Behavioral and neural correlates of delay of gratification 40 years later. PNAS, 108(36), 14998-15003.\n- Kidd, C., Palmeri, H., & Aslin, R. N. (2013). Rational snacking. Cognition, 126(1), 109-114.\n- Watts, T. W., Duncan, G. J., & Quan, H. (2018). Revisiting the marshmallow test. Psychological Science, 29(7), 1159-1177.\n- Carlson, S. M., et al. (2018). Cohort effects in children's delay of gratification. Developmental Psychology, 54(8), 1395-1407.\n- Falk, A., Kosse, F., & Pinger, P. (2020). Re-revisiting the marshmallow test. Psychological Science, 31(1), 100-104.\n- Benjamin, D. J., et al. (2020). Predicting mid-life capital formation with pre-school delay of gratification and life-course measures of self-regulation. Journal of Economic Behavior & Organization, 179, 743-756.\n\n#psychology #marshmallowtest #selfcontrol #willpower #mindset",
+  "tags": [
+   "marshmallow test",
+   "marshmallow experiment",
+   "walter mischel",
+   "delay of gratification",
+   "self control",
+   "willpower",
+   "psychology",
+   "psychology experiment",
+   "marshmallow test debunked",
+   "mindshift productivity"
+  ]
+ },
+ "sources": [
+  "Mischel & Ebbesen (1970); Mischel, Ebbesen & Zeiss (1972): preschoolers at Stanford's Bing Nursery School could eat one treat now or wait (often up to 15 minutes) for two; a bell called the researcher back. Covering the treat and thinking fun thoughts helped children wait.",
+  "Mischel (1958, 1961): earlier studies in Trinidad offering children a small candy bar now or a larger one a week later.",
+  "Mischel & Baker (1975): thinking of marshmallows abstractly (e.g. as puffy clouds) increased waiting.",
+  "Shoda, Mischel & Peake (1990): of about 653 children tested 1968-1974, 185 were reached; SAT correlations (about .42 and .57) came from about 35 children in the diagnostic condition. Mischel, Shoda & Peake (1988) used parent ratings.",
+  "Casey et al. (2011), PNAS: about 59 former participants in their 40s did an impulse-control task in an fMRI scanner; differences were reported between high and low delayers.",
+  "Watts, Duncan & Quan (2018), Psychological Science: 900+ children from the NICHD SECCYD; the association with age-15 achievement was about half the size of the original studies and was reduced by about two thirds with controls for family background, early cognitive ability and home environment.",
+  "Falk, Kosse & Pinger (2020), Psychological Science: a reanalysis arguing the predictive power remains meaningful.",
+  "Kidd, Palmeri & Aslin (2013, online 2012), Cognition: 28 children; after a reliable vs unreliable researcher (art supplies promised), mean waits about 12 vs about 3 minutes; 9 of 14 vs 1 of 14 waited the full 15 minutes.",
+  "Benjamin et al. (2020), J. Economic Behavior & Organization (co-author Walter Mischel): at about age 46, preschool delay did not predict 11 mid-life capital formation measures (average correlation about 0.02).",
+  "Carlson et al. (2018), Developmental Psychology: children tested in the 2000s waited on average about 2 minutes longer than children in the 1960s; in a survey of 358 US adults, 72% expected today's children to wait less."
+ ],
+ "thumbnail": {
+  "text": "THE MARSHMALLOW MYTH",
+  "scene": 4
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "text": [
+    "One",
+    "Marshmallow"
+   ],
+   "sub": "Stanford, late 1960s",
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "happy"
+    }
+   ],
+   "say": "You're four years old. A stranger puts one marshmallow in front of you and leaves the room. What you do next, people say, predicts your whole future. The real story is far more interesting."
+  },
+  {
+   "tag": "The test",
+   "who": {
+    "shirt": "terra",
+    "mood": "calm"
+   },
+   "text": [
+    "Bing Nursery School",
+    "Stanford campus",
+    "a small room"
+   ],
+   "side": "left",
+   "props": [
+    "clock"
+   ],
+   "say": "It's the late nineteen sixties. You go to the Bing Nursery School, on the campus of Stanford University. A friendly researcher leads you into a small room with a table and a chair."
+  },
+  {
+   "type": "list",
+   "heading": "The deal",
+   "items": [
+    "Eat one treat now",
+    "Or wait for her return",
+    "Then you get two"
+   ],
+   "say": "On the table is a treat you picked yourself. A marshmallow, a pretzel, maybe a cookie. The deal is simple. You can eat one now. Or, if you wait until she comes back, you get two."
+  },
+  {
+   "type": "stamp",
+   "stamp": "DING",
+   "text": [
+    "Ring the bell",
+    "and it's over."
+   ],
+   "at": "bell",
+   "say": "And there's a little bell. Ring it at any time, and she'll come straight back. But then you only get the one treat. The door closes. You're alone."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled"
+   },
+   "text": [
+    "one minute...",
+    "two minutes...",
+    "it smells",
+    "so good"
+   ],
+   "side": "left",
+   "props": [
+    "eye"
+   ],
+   "say": "One minute. Two minutes. The marshmallow is right there. It's soft. It smells sweet. Nobody is watching. Or so you think. Behind a one-way mirror, someone is timing you."
+  },
+  {
+   "type": "list",
+   "heading": "What children did",
+   "items": [
+    "Covered their eyes",
+    "Sang to themselves",
+    "Kicked the table",
+    "Licked it, put it back"
+   ],
+   "say": "Over the years, hundreds of children sat in that chair. Some covered their eyes. Some sang songs, kicked the table, or talked to themselves. A few licked the treat and carefully put it back."
+  },
+  {
+   "type": "stat",
+   "big": "15",
+   "label": [
+    "minutes: the longest",
+    "wait in many versions"
+   ],
+   "filled": 30,
+   "say": "In many versions, the longest you had to wait was about fifteen minutes. Some children rang the bell within seconds. Others held out until the very end."
+  },
+  {
+   "tag": "The scientist",
+   "who": {
+    "outfit": "coat",
+    "glasses": true,
+    "hair": "short",
+    "mood": "calm",
+    "name": "Walter Mischel"
+   },
+   "text": [
+    "a small candy now,",
+    "or a bigger one",
+    "next week?"
+   ],
+   "side": "right",
+   "say": "The man behind the test was Walter Mischel, a psychologist at Stanford. Years earlier, in Trinidad, he had asked children a similar question: a small candy bar now, or a bigger one next week?"
+  },
+  {
+   "type": "versus",
+   "tag": "The tricks",
+   "left": {
+    "head": "Staring at it",
+    "items": [
+     "thinking of the taste",
+     "hard to wait"
+    ]
+   },
+   "right": {
+    "head": "Distracted",
+    "items": [
+     "fun thoughts",
+     "treat covered"
+    ]
+   },
+   "say": "Mischel's real question was how children manage to wait. In the early nineteen seventies, his team found that staring at the treat made waiting much harder. Thinking fun thoughts, or covering the treat, made it easier."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "happy"
+   },
+   "text": [
+    "it's just",
+    "a puffy",
+    "cloud"
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "bulb"
+   ],
+   "say": "One trick worked surprisingly well. Children who were told to imagine the marshmallows as puffy white clouds, instead of sweet, chewy snacks, could wait much longer."
+  },
+  {
+   "type": "stamp",
+   "stamp": "SKILL",
+   "text": [
+    "Waiting can",
+    "be learned."
+   ],
+   "at": "skill",
+   "say": "That was the original message of the research. Waiting is not just something you have or don't have. It's a skill, and simple mental tricks can make it much easier."
+  },
+  {
+   "tag": "The follow-up",
+   "who": [
+    {
+     "outfit": "coat",
+     "glasses": true,
+     "hair": "short",
+     "mood": "calm",
+     "name": "Mischel"
+    },
+    {
+     "shirt": "green",
+     "mood": "happy",
+     "name": "his daughters"
+    }
+   ],
+   "props": [
+    "question"
+   ],
+   "say": "Then something happened almost by accident. Mischel's own daughters went to the same nursery school. Years later, at the dinner table, he started asking them how their old classmates were doing."
+  },
+  {
+   "type": "timeline",
+   "items": [
+    {
+     "when": "1968-74",
+     "what": "the preschool tests"
+    },
+    {
+     "when": "1988",
+     "what": "parents rate the teens"
+    },
+    {
+     "when": "1990",
+     "what": "SAT scores compared"
+    },
+    {
+     "when": "2011",
+     "what": "brain scans in their 40s"
+    }
+   ],
+   "say": "So he tracked the children down. In nineteen eighty-eight and nineteen ninety, his team asked parents about their teenagers, and collected test scores. Later, some of the former children even had their brains scanned."
+  },
+  {
+   "type": "list",
+   "heading": "The waiters, as teens",
+   "items": [
+    "concentrated better",
+    "planned ahead",
+    "coped with stress"
+   ],
+   "say": "In the parent surveys, children who had waited longer as preschoolers were described as teenagers who concentrated better, planned ahead, and coped better with frustration and stress."
+  },
+  {
+   "type": "stat",
+   "big": "35",
+   "label": [
+    "children with SAT",
+    "scores reported"
+   ],
+   "filled": 35,
+   "say": "The headline result came from a small group. For about thirty-five children whose parents reported their SAT scores, longer waiting at age four went with clearly higher scores as a teenager."
+  },
+  {
+   "type": "bars",
+   "heading": "Who could they find?",
+   "unit": "",
+   "bars": [
+    {
+     "label": "tested",
+     "value": 653
+    },
+    {
+     "label": "reached",
+     "value": 185
+    },
+    {
+     "label": "SAT link",
+     "value": 35,
+     "hot": true
+    }
+   ],
+   "say": "But look at the numbers. Roughly six hundred and fifty children took the test at Bing. Only about one hundred and eighty-five were reached later. And the famous SAT link rested on just a few dozen."
+  },
+  {
+   "type": "list",
+   "heading": "2011: brain scans",
+   "items": [
+    "About 60 adults",
+    "in their forties",
+    "an impulse-control task",
+    "some brain differences"
+   ],
+   "say": "In two thousand eleven, about sixty of the former children, now in their forties, did an impulse control task inside a brain scanner. Researchers reported some differences in brain activity between the high and low delayers."
+  },
+  {
+   "tag": "The legend",
+   "who": {
+    "shirt": "terra",
+    "mood": "wow"
+   },
+   "text": [
+    "Books.",
+    "Talks.",
+    "Parenting tips.",
+    "Wait = win"
+   ],
+   "punch": true,
+   "side": "left",
+   "say": "That was enough to launch a legend. The marshmallow test spread into bestselling books, talks, classrooms and parenting advice. The message was simple: the child who waits will succeed. The child who eats it is in trouble."
+  },
+  {
+   "type": "stamp",
+   "stamp": "DESTINY?",
+   "text": [
+    "Does one marshmallow",
+    "decide your life?"
+   ],
+   "at": "destiny",
+   "say": "Some even treated it like destiny, as if fifteen minutes at age four could sort children into future winners and losers. Mischel himself warned against reading his work that way."
+  },
+  {
+   "tag": "The cracks",
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled"
+   },
+   "text": [
+    "Who were",
+    "the kids?"
+   ],
+   "side": "left",
+   "props": [
+    "question"
+   ],
+   "say": "Then scientists began to ask an awkward question. Who were these children? Many were the sons and daughters of Stanford professors and students. Hardly a typical group of four-year-olds."
+  },
+  {
+   "type": "stat",
+   "big": "900+",
+   "label": [
+    "children in a bigger,",
+    "more varied study"
+   ],
+   "filled": 70,
+   "say": "In two thousand eighteen, researchers Tyler Watts, Greg Duncan and Haonan Quan ran a much bigger test. They used data on more than nine hundred children from across the United States, from many different backgrounds."
+  },
+  {
+   "type": "bars",
+   "heading": "Strength of the link (old = 100)",
+   "unit": "",
+   "bars": [
+    {
+     "label": "old studies",
+     "value": 100
+    },
+    {
+     "label": "new study",
+     "value": 50
+    },
+    {
+     "label": "+ controls",
+     "value": 17,
+     "hot": true
+    }
+   ],
+   "say": "The link between waiting at four and school results at fifteen was only about half the size of the original. And once they accounted for family background, early abilities and home life, it shrank by about two thirds more."
+  },
+  {
+   "type": "versus",
+   "left": {
+    "head": "The legend",
+    "items": [
+     "willpower at four",
+     "decides your future"
+    ]
+   },
+   "right": {
+    "head": "The data",
+    "items": [
+     "family background",
+     "early abilities",
+     "home life"
+    ]
+   },
+   "say": "In other words, much of what looked like willpower was tangled up with everything else in a child's life. Money at home, early language and thinking skills, and the kind of home the child grew up in."
+  },
+  {
+   "who": [
+    {
+     "shirt": "blue",
+     "glasses": true,
+     "hair": "short",
+     "mood": "puzzled",
+     "name": "economists"
+    },
+    {
+     "outfit": "coat",
+     "hair": "mop",
+     "mood": "calm",
+     "name": "psychologists"
+    }
+   ],
+   "props": [
+    "question"
+   ],
+   "say": "Not everyone accepted the bleakest reading. In twenty twenty, another team reanalyzed the same data and argued that waiting still predicted something real, just far less than the legend claimed. The debate goes on."
+  },
+  {
+   "tag": "The promise",
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled"
+   },
+   "text": [
+    "What if you",
+    "don't trust",
+    "the promise?"
+   ],
+   "punch": true,
+   "side": "right",
+   "say": "But the strangest twist came from Rochester in two thousand twelve. Celeste Kidd and her colleagues asked a question nobody had tested. What if waiting depends on whether you believe the promise?"
+  },
+  {
+   "type": "list",
+   "heading": "Before the marshmallow",
+   "items": [
+    "Promised: better crayons",
+    "Half: she brings them",
+    "Half: 'Sorry, none left'"
+   ],
+   "say": "Before the marshmallow, each child was promised better art supplies. For half the children, the researcher came back with them. For the other half, she returned empty-handed and said sorry, there aren't any."
+  },
+  {
+   "type": "bars",
+   "heading": "Average wait (minutes)",
+   "unit": "",
+   "bars": [
+    {
+     "label": "promise kept",
+     "value": 12
+    },
+    {
+     "label": "promise broken",
+     "value": 3,
+     "hot": true
+    }
+   ],
+   "say": "Then came the marshmallow. Children who had seen a promise kept waited about twelve minutes on average. Children who had seen a promise broken waited only about three."
+  },
+  {
+   "type": "stat",
+   "big": "9 of 14",
+   "label": [
+    "waited the full time",
+    "when promises were kept"
+   ],
+   "filled": 45,
+   "say": "Nine of the fourteen children in the reliable group waited the full fifteen minutes. In the unreliable group, just one did. Same age, same treat, different experience."
+  },
+  {
+   "type": "quote",
+   "quote": [
+    "Delaying gratification",
+    "is only the rational",
+    "choice if the child",
+    "believes..."
+   ],
+   "who": "Celeste Kidd, 2012",
+   "say": "As Kidd put it, delaying gratification is only the rational choice if the child believes a second marshmallow is likely to be delivered. If promises keep getting broken, eating it now is smart."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "calm"
+   },
+   "text": [
+    "Eat it now",
+    "can be",
+    "the smart move"
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "bulb"
+   ],
+   "say": "Think about a child who grows up where food runs out, or where adults don't follow through. For that child, grabbing the marshmallow isn't a lack of willpower. It's a reasonable bet."
+  },
+  {
+   "type": "stat",
+   "tag": "Forty years on",
+   "big": "46",
+   "label": [
+    "average age of the",
+    "Bing kids, resurveyed"
+   ],
+   "filled": 20,
+   "say": "Then, in twenty twenty, a team that included Mischel himself surveyed the original Bing children again, now around forty-six years old. They looked at savings, debt, income and education."
+  },
+  {
+   "type": "stamp",
+   "stamp": "NO LINK",
+   "text": [
+    "Preschool waiting",
+    "didn't predict mid-life"
+   ],
+   "at": "link",
+   "say": "The result? Their preschool waiting time showed essentially no link to their money and education in middle age. Fifteen minutes at four did not predict their forties."
+  },
+  {
+   "tag": "Kids today",
+   "who": [
+    {
+     "shirt": "blue",
+     "mood": "calm",
+     "name": "1960s"
+    },
+    {
+     "shirt": "green",
+     "mood": "calm",
+     "name": "1980s"
+    },
+    {
+     "shirt": "terra",
+     "mood": "happy",
+     "name": "2000s"
+    }
+   ],
+   "props": [
+    "clock"
+   ],
+   "say": "And here's a surprise. A two thousand eighteen study compared children tested in the sixties, the eighties and the two thousands. Today's kids waited longer, about two minutes more on average than in the sixties."
+  },
+  {
+   "type": "stat",
+   "big": "72%",
+   "label": [
+    "of adults guessed",
+    "kids would wait less"
+   ],
+   "filled": 50,
+   "say": "Most adults guessed the opposite. In a survey, about seventy-two percent expected today's children to wait less. Our feeling that self-control is collapsing may say more about us than about kids."
+  },
+  {
+   "type": "list",
+   "tag": "What it means",
+   "heading": "What the test shows",
+   "items": [
+    "Waiting is a skill",
+    "Tricks make it easier",
+    "Trust matters",
+    "Background matters"
+   ],
+   "say": "So what does the marshmallow test really show? Waiting is a skill, not a fixed trait. Simple tricks make it easier. Trust matters. And a child's background shapes the choice more than the legend admits."
+  },
+  {
+   "type": "versus",
+   "left": {
+    "head": "Willpower myth",
+    "items": [
+     "try harder",
+     "blame yourself"
+    ]
+   },
+   "right": {
+    "head": "Real lesson",
+    "items": [
+     "change the setup",
+     "build trust"
+    ]
+   },
+   "say": "For you, that's actually good news. You don't need iron willpower. You can change the setup. Put the phone in another room. Hide the snacks. Make the future reward feel real."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "happy"
+   },
+   "text": [
+    "out of sight,",
+    "out of mind"
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "eye"
+   ],
+   "say": "That's exactly what the best waiters did at four years old. They didn't stare at the marshmallow and grit their teeth. They turned away, sang a song, or turned it into a cloud."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled"
+   },
+   "text": [
+    "Is the reward",
+    "really coming?"
+   ],
+   "side": "right",
+   "props": [
+    "question"
+   ],
+   "say": "And when you struggle to wait, ask Kidd's question. Do I actually believe the reward is coming? If you don't trust the future, building that trust may matter more than willpower."
+  },
+  {
+   "type": "stamp",
+   "tag": "Your turn",
+   "stamp": "DING",
+   "text": [
+    "Would you",
+    "ring the bell?"
+   ],
+   "at": "bell",
+   "say": "So, back to that little room. One marshmallow. One bell. The door closes. Would you have rung the bell, or waited for two? Tell me honestly in the comments."
+  },
+  {
+   "type": "title",
+   "text": [
+    "Subscribe"
+   ],
+   "sub": "for the next experiment",
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "happy"
+    }
+   ],
+   "say": "And if you want the full story behind the next famous experiment, subscribe. There's always more to it than the legend."
+  }
+ ]
+}

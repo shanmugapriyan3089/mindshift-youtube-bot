@@ -73,12 +73,12 @@ const SCENES = [
   handLetter('QUESTIONS', 430, 490, 44, { face: 'marker', col: SK.graph, key: 'qh', reveal: ev(when('sheet'), 0.3) });
   handLetter('How fast were the', 430, 590, 42, { col: SK.ink, key: 'q3a', reveal: ev(when('fast'), 0.5) });
   handLetter('cars going when', 430, 650, 42, { col: SK.ink, key: 'q3b', reveal: ev(when('going'), 0.4) });
-  handLetter('they', 270, 720, 42, { col: SK.ink, key: 'q3c', reveal: ev(when('hit', 1) - 0.3, 0.2) });
-  if (TT >= when('hit', 1)) { const [x0, x1] = handLetter('HIT', 380, 724, 56, { face: 'marker', col: SK.red, key: 'q3h', reveal: ev(when('hit', 1), 0.2) });
+  handLetter('they', 320, 720, 42, { col: SK.ink, key: 'q3c', reveal: ev(when('hit', 1) - 0.3, 0.2) });
+  if (TT >= when('hit', 1)) { const [x0, x1] = handLetter('HIT', 450, 724, 56, { face: 'marker', col: SK.red, key: 'q3h', reveal: ev(when('hit', 1), 0.2) });
     highlight(x0 - 8, x1 + 8, 708, 54, ev(when('hit', 1) + 0.2, 0.3)); }
-  handLetter('each other?', 560, 720, 42, { col: SK.ink, key: 'q3d', reveal: ev(when('each'), 0.3) });
-  gpencil([[220, 840], [480, 840]], { key: 'ans', w: 3, a: 0.7, part: ev(when('each') + 0.3, 0.3) });
-  handLetter('___ mph', 560, 850, 42, { col: SK.graph, key: 'mph3', reveal: ev(when('each') + 0.4, 0.3) });
+  handLetter('each other?', 430, 790, 42, { col: SK.ink, key: 'q3d', reveal: ev(when('each'), 0.3) });
+  gpencil([[220, 880], [480, 880]], { key: 'ans', w: 3, a: 0.7, part: ev(when('each') + 0.3, 0.3) });
+  handLetter('___ mph', 560, 890, 42, { col: SK.graph, key: 'mph3', reveal: ev(when('each') + 0.4, 0.3) });
   person(820, onGround(GY, 60), 60, { key: 'hero', mood: 'puzzled', look: [-1, -0.6], arms: [-1.2, 0.4] });
   pencilTool(745, 1000, -0.75, 1);
   pageTag('the question');
@@ -103,13 +103,13 @@ const SCENES = [
 () => {
   sketchPage({ grid: 'dots' }); ground('g5', GY);
   const t1 = when('smashed', 2), t2 = when('contacted', 2);
-  handLetter('SMASHED', 290, 520, 60, { face: 'marker', col: SK.red, key: 'l5a', reveal: ev(t1, 0.3) });
-  gauge(290, 820, 160, 0.68 * EZ.io(ev(t1 + 0.3, 0.8)), 'ga', ev(t1, 0.4));
-  if (TT >= t1 + 0.8) handLetter('about 41 mph', 290, 900, 50, { face: 'marker', col: SK.ink, key: 'v5a', reveal: ev(t1 + 0.8, 0.4) });
+  handLetter('SMASHED', 290, 520, 54, { face: 'marker', col: SK.red, key: 'l5a', reveal: ev(t1, 0.3) });
+  gauge(290, 820, 150, 0.68 * EZ.io(ev(t1 + 0.3, 0.8)), 'ga', ev(t1, 0.4));
+  if (TT >= t1 + 0.8) handLetter('about 41 mph', 290, 900, 44, { face: 'marker', col: SK.ink, key: 'v5a', reveal: ev(t1 + 0.8, 0.4) });
   if (TT >= t2 - 0.2) {
-    handLetter('CONTACTED', 770, 520, 56, { face: 'marker', col: SK.green, key: 'l5b', reveal: ev(t2, 0.3) });
-    gauge(770, 820, 160, 0.53 * EZ.io(ev(t2 + 0.3, 0.8)), 'gb', ev(t2, 0.4));
-    if (TT >= t2 + 0.8) handLetter('about 32 mph', 770, 900, 50, { face: 'marker', col: SK.ink, key: 'v5b', reveal: ev(t2 + 0.8, 0.4) });
+    handLetter('CONTACTED', 740, 520, 48, { face: 'marker', col: SK.green, key: 'l5b', reveal: ev(t2, 0.3) });
+    gauge(740, 820, 150, 0.53 * EZ.io(ev(t2 + 0.3, 0.8)), 'gb', ev(t2, 0.4));
+    if (TT >= t2 + 0.8) handLetter('about 32 mph', 740, 900, 44, { face: 'marker', col: SK.ink, key: 'v5b', reveal: ev(t2 + 0.8, 0.4) });
   }
   stamp('SAME FILM', 540, 1090, when('same'), -0.06, 's5');
   pageTag('the guesses');
@@ -153,7 +153,7 @@ const SCENES = [
     handLetter(val, x + 110, base - h - 30, 46, { face: 'marker', col, key: 'bv7' + i, reveal: ev(t + 0.6, 0.4) });
   });
   pageTag('who said yes');
-  say([[S[6], ['about 1 in 3 of the', 'smashed group: yes.'], [[1, 'yes.']]], [when('hit', 2) - 0.3, ['the hit group:', 'about 1 in 7.'], [[1, '1 in 7.']]]], S[6], 1400);
+  say([[S[6], ['about 1 in 3 of the', 'smashed group: yes.'], [[1, 'yes.']]], [when('hit', 2) - 0.3, ['the hit group:', 'about 1 in 7.'], [[1, '1 in 7.']]]], S[6]);
 },
 // ---- 8. there was no glass ----------------------------------------------------------------------------
 () => {

@@ -96,7 +96,7 @@ const SCENES = [
   const sc = TT >= when('late', 2);
   person(720, onGround(GY, 58), 58, { key: 'hero', mood: sc ? 'scared' : 'calm', look: [0, -1], arms: [-1.2, -1.2] });
   if (sc) for (let i = 0; i < 3; i++) sweat(790 - i * 10, 1000 + i * 12, ((TT * 1.4 + i * 0.33) % 1), 'sw4' + i);
-  stamp('HURRY', 700, 880, when('hurry', 1), -0.07, 's4');
+  stamp('HURRY', 680, 880, when('hurry', 1), -0.07, 's4');
   pageTag('the clock');
   say([[S[3], ['they look at', 'the clock.'], [[1, 'clock.']]], [when('late', 2), ["you're late.", 'hurry.'], [[1, 'hurry.']]]], S[3]);
 },
@@ -119,11 +119,11 @@ const SCENES = [
   handLetter('stopped to help', 540, 450, 60, { face: 'marker', col: SK.ink, key: 't6', reveal: ev(S[5], 0.4) });
   gline([[540, 520], [540, 1150]], { key: 'div6', w: 4, col: SK.graph, part: ev(S[5] + 0.2, 0.4) });
   handLetter('time to spare', 300, 580, 46, { col: SK.ink, key: 'l6a', reveal: ev(when('spare') - 0.4, 0.4) });
-  if (TT >= when('spare')) { iconPeople(150, 670, 5, 2, 72, 6, ev(when('stopped'), 0.8), 'ip6a', SK.green);
-    handLetter('about 63%', 300, 960, 64, { face: 'marker', col: SK.green, key: 'v6a', reveal: ev(when('stopped') - 0.3, 0.4) }); }
+  if (TT >= when('spare')) { iconPeople(150, 670, 5, 2, 72, 6, ev(when('help'), 0.8), 'ip6a', SK.green);
+    handLetter('about 63%', 300, 960, 56, { face: 'marker', col: SK.green, key: 'v6a', reveal: ev(when('help') - 0.3, 0.4) }); }
   if (TT >= when('big')) { handLetter('in a big hurry', 780, 580, 46, { col: SK.ink, key: 'l6b', reveal: ev(when('big') - 0.2, 0.4) });
     iconPeople(630, 670, 5, 2, 72, 1, ev(when('only'), 0.4), 'ip6b', SK.red);
-    handLetter('about 10%', 780, 960, 64, { face: 'marker', col: SK.red, key: 'v6b', reveal: ev(when('only'), 0.4) });
+    handLetter('about 10%', 770, 960, 56, { face: 'marker', col: SK.red, key: 'v6b', reveal: ev(when('only'), 0.4) });
     clock(780, 1080, 50, 'ck6', clamp(ev(when('big'), 0.4)), 1.2); }
   pageTag('the result');
   say([[S[5], ['time to spare:', 'about 63% helped.'], [[1, '63%']]], [when('big') - 0.2, ['in a big hurry:', 'about 10%.'], [[1, '10%.']]]], S[5]);
@@ -134,7 +134,7 @@ const SCENES = [
   card(110, 430, 360, 250, ['GOOD', 'SAMARITAN'], 'cA7', ev(when('topic') - 0.2, 0.4), null, SK.green);
   card(580, 430, 340, 250, ['JOBS'], 'cB7', ev(when('topic'), 0.4), null, SK.ink);
   handLetter('=', 525, 580, 90, { face: 'marker', col: SK.ink, key: 'eq7', reveal: ev(when('difference'), 0.3) });
-  stamp('NO DIFFERENCE', 520, 800, when('difference'), -0.05, 's7');
+  stamp('NO DIFFERENCE', 500, 800, when('difference'), -0.05, 's7');
   if (TT >= when('hurried')) { slumped(170, 50, 'man7');
     const x = lerp(520, 820, EZ.io(ev(when('hurried'), 2.4))), sw = 30 * Math.sin(TT * 9);
     person(x, onGround(GY, 46), 46, { key: 'hu7', shirt: '#8fa7c2', hair: 'mop', hairCol: '#333', mood: 'calm', look: [1, 0], arms: [-1.2 + sw / 100, -1.2 - sw / 100] });
@@ -149,7 +149,7 @@ const SCENES = [
   const up = TT >= when('stepped') ? EZ.io(ev(when('stepped'), 0.6)) : 0;
   person(lerp(560, 430, up), onGround(GY, 62) - 40 * Math.sin(Math.PI * up), 62, { key: 'hero', mood: 'calm', look: [1, 0], arms: [-1.0, -1.0] });
   if (TT >= when('stepped')) { arrowPencil(arcPts(330, 1150, 110, Math.PI * 1.1, Math.PI * 1.9, 14), ev(when('stepped'), 0.5), { key: 'ar8', w: 4, col: SK.red });
-    handLetter('STEPPED OVER HIM', 540, 470, 76, { face: 'marker', col: SK.red, key: 'so8', reveal: ev(when('stepped'), 0.4) }); }
+    handLetter('STEPPED OVER HIM', 520, 470, 64, { face: 'marker', col: SK.red, key: 'so8', reveal: ev(when('stepped'), 0.4) }); }
   if (TT >= when('strangers', 2) - 0.3) { const NC = sketchBox(560, 560, 360, 160, 8, 0.03), k = ev(when('strangers', 2) - 0.3, 0.4);
     gfill(NC, '#fffdf6', { key: 'nc8f', off: [4, 4], a: clamp(k * 2) }); gline(NC, { closed: true, key: 'nc8', w: 4, part: k });
     handLetter('talk: helping', 740, 625, 40, { col: SK.ink, key: 'nt8a', reveal: ev(when('helping', 3), 0.3) });
