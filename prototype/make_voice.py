@@ -80,7 +80,7 @@ function when(word, n = 1) {{
   }}
   // last resort: the transcriber wrote a close variant (stop / stopped / stops): take the nth word that starts the same way
   const p4 = want.length > 4 ? want.slice(0, 4) : null;
-  if (p4) {{ let k = 0; for (const w of WORDS) { const x = norm(w.text); if (x.startsWith(p4) && Math.abs(x.length - want.length) <= 4 && ++k === n) return w.start; } }}
+  if (p4) {{ let k = 0; for (const w of WORDS) {{ const x = norm(w.text); if (x.startsWith(p4) && Math.abs(x.length - want.length) <= 4 && ++k === n) return w.start; }} }}
   throw new Error('when(): word not in narration: ' + word + ' #' + n);
 }}
 """
