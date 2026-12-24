@@ -51,6 +51,10 @@ def caption(piece):
             f"More psychology stories on YouTube: @MindShiftProductivity\n\n{TAGS}")[:2200]
 
 
+class AssetMissing(RuntimeError):
+    pass
+
+
 def video_url(folder):
     """Public URL of the release asset (follow GitHub's redirect to the direct file URL).
     Shorts: release short-<slug> / <slug>.mp4.  Long videos: release long-<slug> / <slug>-teaser.mp4 (a <=75 s vertical teaser)."""
@@ -60,7 +64,7 @@ def video_url(folder):
         slug = folder.replace("sketch_", ""); url = f"https://github.com/{REPO}/releases/download/short-{slug}/{slug}.mp4"
     r = requests.head(url, allow_redirects=True, timeout=60)
     if r.status_code != 200:
-        raise RuntimeError(f"release asset missing: {url} ({r.status_code})")
+        raise AssetMissing(f"release asset missing: {url} ({r.status_code})")
     return r.url
 
 
@@ -113,8 +117,13 @@ def main():
         return
     todo = due()
     print(f"due for Instagram: {[os.path.basename(p) for p in todo]}")
-    if todo:
-        post(todo[0])
+    for piece in todo:   # one post per run; an item whose video file does not exist is marked skipped so it never blocks the queue
+        try:
+            post(piece)
+            break
+        except AssetMissing as e:
+            print(f"::warning::skipping {os.path.basename(piece)}: {e}")
+            json.dump({"skipped": str(e), "posted_at": dt.datetime.now(dt.timezone.utc).isoformat()}, open(os.path.join(piece, "instagram.json"), "w"), indent=2)
 
 
 if __name__ == "__main__":
