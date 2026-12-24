@@ -258,13 +258,78 @@
         "1979, Ohio State University: Bibb Latane, Kipling Williams and Stephen Harkins had students clap and shout as loudly as they could, alone or in groups.",
         "Blindfolds and headphones with noise meant students could not see or hear the others.",
         "In 'pseudo-groups' a student shouted alone but believed others were shouting too.",
-        "Students who believed five others were shouting with them produced roughly a third less noise than when they knew they were alone."
+        "Students who believed one other person was shouting with them produced about 82% of their solo noise; those who believed five others were shouting produced about 74%, roughly a quarter less, even though they were actually alone."
       ],
       "twist": "Nobody was there to slack off with. Just believing you're part of a group made people put in less effort, without noticing. The authors called it social loafing; it echoes Ringelmann's rope-pulling studies from the 1880s-1910s.",
       "ending_question": "In which group project do you quietly pull a little less, because someone else will?",
       "sources": [
         "Latane, B., Williams, K., & Harkins, S. (1979). Many hands make light the work: The causes and consequences of social loafing. Journal of Personality and Social Psychology, 37(6), 822-832.",
         "Ingham, A. G., Levinger, G., Graves, J., & Peckham, V. (1974). The Ringelmann effect: Studies of group size and group performance. Journal of Experimental Social Psychology, 10(4), 371-384."
+      ]
+    },
+    {
+      "slug": "smoke-room",
+      "title": "The Smoke-Filled Room (Latane & Darley, 1968)",
+      "angle": "You're filling in a questionnaire in a small waiting room. Smoke starts pouring in through a vent. The two people next to you don't move.",
+      "facts": [
+        "1968, Columbia University: John Darley and Bibb Latane had students fill in questionnaires while white smoke began puffing into the room through a wall vent.",
+        "Alone, about 75% of students left the room and reported the smoke, most within a few minutes.",
+        "With two other people in the room who were secretly working for the researchers and ignored the smoke, only about 10% reported it.",
+        "In groups of three real participants, the smoke was reported in about 38% of groups."
+      ],
+      "twist": "Nobody wanted to look silly by panicking, so everyone checked everyone else's calm face, and the calm faces told them it was fine. Some later explained the smoke away as steam or 'truth gas'.",
+      "ending_question": "Would you get up if everyone around you stayed calm?",
+      "sources": [
+        "Latane, B., & Darley, J. M. (1968). Group inhibition of bystander intervention in emergencies. Journal of Personality and Social Psychology, 10(3), 215-221."
+      ]
+    },
+    {
+      "slug": "copy-machine",
+      "title": "The Copy Machine Excuse (Langer, Blank & Chanowitz, 1978)",
+      "angle": "You're about to use the photocopier. A stranger asks to cut in front of you, and gives a reason that is no reason at all.",
+      "facts": [
+        "1978, the City University of New York graduate center: Ellen Langer, Arthur Blank and Benzion Chanowitz had a stranger ask people at a copier to let them go first with five pages.",
+        "'Excuse me, I have five pages. May I use the Xerox machine?' worked about 60% of the time.",
+        "Adding a real reason, '...because I'm in a rush?', worked about 94% of the time.",
+        "Adding an empty reason, '...because I have to make copies?', still worked about 93% of the time."
+      ],
+      "twist": "The word 'because' alone did most of the work, for a small favour. With twenty pages, the empty reason no longer helped. A later study (Folkes, 1985) did not replicate the original result, so treat it as a small, debated effect.",
+      "ending_question": "How often do you say yes just because someone said 'because'?",
+      "sources": [
+        "Langer, E. J., Blank, A., & Chanowitz, B. (1978). The mindlessness of ostensibly thoughtful action: The role of 'placebic' information in interpersonal interaction. Journal of Personality and Social Psychology, 36(6), 635-642.",
+        "Folkes, V. S. (1985). Mindlessness or mindfulness: A partial replication and extension of Langer, Blank, and Chanowitz. Journal of Personality and Social Psychology, 48(3), 600-604."
+      ]
+    },
+    {
+      "slug": "shaky-bridge",
+      "title": "The Shaky Bridge (Dutton & Aron, 1974)",
+      "angle": "You're halfway across a narrow bridge swaying high above a river. A stranger stops you with a quick survey, and gives you her phone number.",
+      "facts": [
+        "1974, North Vancouver: Donald Dutton and Arthur Aron had a woman interview men right after they crossed either the swaying Capilano Suspension Bridge, about 70 m above rocks and rapids, or a low, solid bridge upstream.",
+        "She gave each man her phone number 'in case he wanted to talk more about the study'.",
+        "About half the men from the swaying bridge (9 of 18 in the main study) called her, versus about one in eight (2 of 16) from the solid bridge."
+      ],
+      "twist": "The men seem to have read their pounding hearts from fear as attraction. The study was small, and later work suggests the effect depends on the situation, so hedge it.",
+      "ending_question": "Was that a spark, or just a racing heart?",
+      "sources": [
+        "Dutton, D. G., & Aron, A. P. (1974). Some evidence for heightened sexual attraction under conditions of high anxiety. Journal of Personality and Social Psychology, 30(4), 510-517."
+      ]
+    },
+    {
+      "slug": "lost-in-the-mall",
+      "title": "Lost in the Mall (Loftus & Pickrell, 1995)",
+      "angle": "A researcher hands you four stories from your childhood, written with help from your family. You remember three. Then you start remembering the fourth.",
+      "facts": [
+        "1995, University of Washington: Elizabeth Loftus and Jacqueline Pickrell gave 24 adults short descriptions of four childhood events, three real ones supplied by a relative and one false: being lost in a shopping mall around age five or six.",
+        "Over two interviews, participants were asked to write and tell what they remembered of each event.",
+        "About a quarter of them (6 of 24) came to remember the false mall event, fully or partly.",
+        "A larger preregistered replication in 2023 (Murphy and colleagues, 123 people) found about 35% formed a false memory under its coding."
+      ],
+      "twist": "The false memory often grew details on its own: what the stranger looked like, who found them. Critics note small samples and that being lost is a common, mild event, so it says less about implanting traumatic memories.",
+      "ending_question": "Which of your childhood memories would you bet your life on?",
+      "sources": [
+        "Loftus, E. F., & Pickrell, J. E. (1995). The formation of false memories. Psychiatric Annals, 25(12), 720-725.",
+        "Murphy, G., Dawson, C. A., Huston, C., et al. (2023). Lost in the mall again: A preregistered replication and extension of Loftus & Pickrell (1995). Memory, 31(6), 1-13."
       ]
     }
   ]

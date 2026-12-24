@@ -73,8 +73,8 @@ const SCENES = [
   handLetter('QUESTIONS', 430, 490, 44, { face: 'marker', col: SK.graph, key: 'qh', reveal: ev(when('sheet'), 0.3) });
   handLetter('How fast were the', 430, 590, 42, { col: SK.ink, key: 'q3a', reveal: ev(when('fast'), 0.5) });
   handLetter('cars going when', 430, 650, 42, { col: SK.ink, key: 'q3b', reveal: ev(when('going'), 0.4) });
-  handLetter('they', 320, 720, 42, { col: SK.ink, key: 'q3c', reveal: ev(when('hit', 1) - 0.3, 0.2) });
-  if (TT >= when('hit', 1)) { const [x0, x1] = handLetter('HIT', 450, 724, 56, { face: 'marker', col: SK.red, key: 'q3h', reveal: ev(when('hit', 1), 0.2) });
+  handLetter('they', 300, 720, 42, { col: SK.ink, key: 'q3c', reveal: ev(when('hit', 1) - 0.3, 0.2) });
+  if (TT >= when('hit', 1)) { const [x0, x1] = handLetter('HIT', 470, 724, 56, { face: 'marker', col: SK.red, key: 'q3h', reveal: ev(when('hit', 1), 0.2) });
     highlight(x0 - 8, x1 + 8, 708, 54, ev(when('hit', 1) + 0.2, 0.3)); }
   handLetter('each other?', 430, 790, 42, { col: SK.ink, key: 'q3d', reveal: ev(when('each'), 0.3) });
   gpencil([[220, 880], [480, 880]], { key: 'ans', w: 3, a: 0.7, part: ev(when('each') + 0.3, 0.3) });
@@ -119,11 +119,11 @@ const SCENES = [
 () => {
   sketchPage({ grid: 'ruled' }); ground('g6', GY);
   // a calendar page flips on "week"
-  const cp = ev(when('week') - 0.2, 0.4), CL = sketchBox(110, 420, 260, 260, 8, 0.03);
+  const cp = ev(when('week') - 0.2, 0.4), CL = sketchBox(110, 420, 260, 290, 8, 0.03);
   gfill(CL, '#fffdf6', { key: 'clf', off: [5, 5], a: clamp(cp * 2) }); gline(CL, { closed: true, key: 'cl', w: 5, part: cp });
   gfill([[112, 422], [368, 422], [368, 490], [112, 490]], SK.red, { key: 'clt', off: [0, 0], a: 0.8 * clamp(cp * 2) });
-  handLetter('+7', 240, 610, 110, { face: 'marker', col: SK.ink, key: 'cl7', reveal: ev(when('week'), 0.3) });
-  handLetter('days', 240, 660, 36, { col: SK.graph, key: 'cld', reveal: ev(when('week') + 0.2, 0.3) });
+  handLetter('+7', 240, 600, 100, { face: 'marker', col: SK.ink, key: 'cl7', reveal: ev(when('week'), 0.3) });
+  handLetter('days', 240, 676, 34, { col: SK.graph, key: 'cld', reveal: ev(when('week') + 0.2, 0.3) });
   person(270, onGround(GY, 64), 64, { key: 'hero', mood: TT >= when('glass', 1) ? 'puzzled' : 'calm', look: [1, -0.4], arms: [-1.2, -1.2] });
   // the new question
   if (TT >= when('question', 3) - 0.2) {
@@ -165,8 +165,8 @@ const SCENES = [
   // the memory: graphite shards pencilled in where there were none
   if (TT >= when('memory')) for (let i = 0; i < 6; i++) { const x = 380 + i * 64, y = 715 - (i % 2) * 25, k = ev(when('memory') + i * 0.08, 0.25);
     gpencil([[x, y], [x + 22, y - 30], [x + 34, y + 4]], { key: 'sh8' + i, w: 4, col: SK.red, a: 0.9, part: k, closed: true }); }
-  if (TT >= when('answer')) handLetter('not just your answer', 330, 970, 46, { col: SK.ink, key: 'na8', reveal: ev(when('answer') - 0.3, 0.4) });
-  if (TT >= when('memory')) handLetter('your MEMORY.', 330, 1060, 66, { face: 'marker', col: SK.red, key: 'mm8', reveal: ev(when('memory'), 0.4) });
+  if (TT >= when('answer')) handLetter('not just your answer', 350, 960, 44, { col: SK.ink, key: 'na8', reveal: ev(when('answer') - 0.3, 0.4) });
+  if (TT >= when('memory')) handLetter('your MEMORY.', 350, 1080, 62, { face: 'marker', col: SK.red, key: 'mm8', reveal: ev(when('memory'), 0.4) });
   person(790, onGround(GY, 62), 62, { key: 'hero', mood: TT >= when('memory') ? 'scared' : 'wow', look: [-0.6, -1], arms: [-1.2, -1.2] });
   pageTag('the twist');
   say([[S[7], ['there was no', 'broken glass.'], [[0, 'no']]], [when('answer') - 0.4, ['it changed', 'your memory.'], [[1, 'memory.']]]], S[7]);
@@ -181,8 +181,8 @@ const SCENES = [
     gpencil([[x + 30, 590], [x + 90, 500], [x + 140, 560], [x + 210, 480]], { key: 'phl' + i, w: 3, a: 0.6, part: k });
     if (TT >= when('edited')) { graphiteScribble(x + 150, 520, 80, 50, 'ed' + i, { n: 22 }); pencilTool(x + 150 + 10 * Math.sin(TT * 8 + i), 545, -0.75, 0.6); }
   });
-  if (TT >= when('memories')) handLetter('your memories', 540, 710, 52, { col: SK.ink, key: 'ym9', reveal: ev(when('memories'), 0.4) });
-  if (TT >= when('edited')) handLetter('EDITED?', 540, 800, 80, { face: 'marker', col: SK.red, key: 'ed9', reveal: ev(when('edited'), 0.3) });
+  if (TT >= when('memories')) handLetter('your memories', 540, 690, 52, { col: SK.ink, key: 'ym9', reveal: ev(when('memories'), 0.4) });
+  if (TT >= when('edited')) handLetter('EDITED?', 540, 830, 76, { face: 'marker', col: SK.red, key: 'ed9', reveal: ev(when('edited'), 0.3) });
   person(540, onGround(GY, 80), 80, { key: 'hero', mood: 'puzzled', look: [0, -1], arms: [-1.2, -1.2] });
   pageTag('your turn');
   say([[S[8], ['how many of your', 'memories were edited?'], [[1, 'edited?']]], [when('asked'), ['...by the way', 'someone asked?'], [[1, 'asked?']]], [when('think'), ['think about it.', 'then tell me.'], [[1, 'tell me.']]]], S[8]);
