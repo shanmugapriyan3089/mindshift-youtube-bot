@@ -124,6 +124,14 @@ def main():
         except AssetMissing as e:
             print(f"::warning::skipping {os.path.basename(piece)}: {e}")
             json.dump({"skipped": str(e), "posted_at": dt.datetime.now(dt.timezone.utc).isoformat()}, open(os.path.join(piece, "instagram.json"), "w"), indent=2)
+        except Exception as e:   # any other error: count it; after 3 tries give up on this item so the rest still go out
+            fl = os.path.join(piece, "instagram_failures.json")
+            n = (json.load(open(fl)).get("count", 0) if os.path.exists(fl) else 0) + 1
+            json.dump({"count": n, "last": str(e)[:300]}, open(fl, "w"))
+            print(f"::warning::{os.path.basename(piece)} failed ({n}/3): {e}")
+            if n >= 3:
+                json.dump({"skipped": f"failed 3 times: {str(e)[:200]}", "posted_at": dt.datetime.now(dt.timezone.utc).isoformat()}, open(os.path.join(piece, "instagram.json"), "w"), indent=2)
+            continue
 
 
 if __name__ == "__main__":
