@@ -1,0 +1,665 @@
+{
+ "title": "The Robbers Cave Experiment: The Full Story",
+ "kind": "long",
+ "youtube": {
+  "title": "Summer Camp Turned Boys Into Enemies. Or Did It? Robbers Cave (Full Story)",
+  "description": "Twenty-two boys. One summer camp. Within days, two groups were burning flags and raiding cabins. The Robbers Cave experiment is taught as proof that competition turns us into enemies, and that shared goals make us friends again.\n\nThis is the full story, told from the inside as one of the boys: the forgotten 1953 camp where the boys refused to fight, the tournament, the raids, the stolen knives, the blocked water tank, and what psychologist Gina Perry found decades later in Sherif's archive.\n\nWho is YOUR other group, and who set up the fight? Tell me in the comments.\n\n{chapters}\n\nSources:\n- Sherif, M., Harvey, O. J., White, B. J., Hood, W. R., & Sherif, C. W. (1961). Intergroup Conflict and Cooperation: The Robbers Cave Experiment. University of Oklahoma Book Exchange.\n- Sherif, M. (1956). Experiments in group conflict. Scientific American, 195(5), 54-58.\n- Perry, G. (2018). The Lost Boys: Inside Muzafer Sherif's Robbers Cave Experiment. Scribe.\n- American Psychological Association, Psychology Teacher Network: interview with Gina Perry on The Lost Boys.\n\n#psychology #robberscave #socialpsychology #mindset",
+  "tags": [
+   "robbers cave experiment",
+   "muzafer sherif",
+   "intergroup conflict",
+   "psychology",
+   "social psychology",
+   "psychology experiment",
+   "realistic conflict theory",
+   "the lost boys gina perry",
+   "us vs them",
+   "mindshift productivity"
+  ]
+ },
+ "sources": [
+  "Sherif et al. (1961), Intergroup Conflict and Cooperation: The Robbers Cave Experiment: 22 eleven-year-old boys, two groups (Rattlers, Eagles) at a Boy Scout camp in Robbers Cave State Park, Oklahoma, summer 1954; tournament with trophy, medals and pocket knives; Eagles burned the Rattlers' flag; cabin raids; stolen knives and medals.",
+  "Sherif et al. (1961): at the end of stage 2 about 93% of friendship choices were in-group; out-group choices were 6.4% (Rattlers) and 7.5% (Eagles), rising to about 36.4% and 23.2% after the superordinate goals (water supply, the Treasure Island film costing $15, the stuck food truck pulled with the tug-of-war rope).",
+  "Sherif et al. (1961): mere contact (meals, a movie, fireworks) did not reduce hostility; the joint water-line repair lasted over 45 minutes; the boys asked to go home on one bus and the Rattlers spent their $5 prize on both groups.",
+  "Perry, G. (2018), The Lost Boys: the 1953 Middle Grove camp (Panthers vs Pythons) was abandoned after the boys did not turn on each other; staff provoked conflict (an assistant tore down a tent); a boy found a staff notebook; Perry interviewed surviving participants.",
+  "APA Psychology Teacher Network interview with Gina Perry: the boys watched the men closely and tried to guess what they wanted; Sherif was aiming to prove his theory from Middle Grove through Robbers Cave.",
+  "Behavioral Scientist, 'Journey to Robbers Cave': a Middle Grove judge recalled a knife as the grand prize; a boy asked about microphones in the mess hall."
+ ],
+ "thumbnail": {
+  "text": "SUMMER CAMP WAR",
+  "scene": 16
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "text": [
+    "The Summer Camp",
+    "Experiment"
+   ],
+   "sub": "Oklahoma, 1954",
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "calm"
+    }
+   ],
+   "say": "Nineteen fifty-four. Twenty-two boys go to summer camp. Within days, two groups are burning flags and raiding cabins. It is taught as proof that we are wired for us versus them. But the real story starts a year earlier, at a camp almost nobody talks about."
+  },
+  {
+   "tag": "The invitation",
+   "who": {
+    "shirt": "terra",
+    "mood": "happy"
+   },
+   "text": [
+    "Summer camp",
+    "in the woods.",
+    "About 3 weeks."
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "exclaim"
+   ],
+   "say": "You're eleven years old, growing up in Oklahoma City. A man visits your family and offers you a place at a summer camp in the woods, for about three weeks. Your parents say yes."
+  },
+  {
+   "type": "list",
+   "heading": "What nobody tells you",
+   "items": [
+    "The camp is an experiment",
+    "Counsellors are researchers",
+    "Everything is written down"
+   ],
+   "props": [
+    "eye"
+   ],
+   "say": "What nobody tells you is that the camp is an experiment. The friendly counsellors are researchers. They write down what you say, what you do, and who your friends are."
+  },
+  {
+   "who": {
+    "outfit": "coat",
+    "glasses": true,
+    "hair": "short",
+    "mood": "calm",
+    "name": "Muzafer Sherif"
+   },
+   "text": [
+    "Muzafer Sherif",
+    "Turkish-born",
+    "psychologist"
+   ],
+   "side": "left",
+   "props": [
+    "book"
+   ],
+   "say": "The man behind it is Muzafer Sherif, a Turkish-born psychologist at the University of Oklahoma. He has a theory about where hatred between groups really comes from."
+  },
+  {
+   "type": "versus",
+   "left": {
+    "head": "The usual idea",
+    "items": [
+     "hate is inside us",
+     "bad people"
+    ]
+   },
+   "right": {
+    "head": "Sherif's idea",
+    "items": [
+     "competition",
+     "only one can win"
+    ]
+   },
+   "say": "Many people thought prejudice simply lives inside us. Sherif disagreed. He believed groups turn hostile when they compete for something only one of them can win, and that shared goals could bring them back together."
+  },
+  {
+   "tag": "The first camp",
+   "type": "timeline",
+   "items": [
+    {
+     "when": "1949",
+     "what": "first camp"
+    },
+    {
+     "when": "1953",
+     "what": "Middle Grove"
+    },
+    {
+     "when": "1954",
+     "what": "Robbers Cave"
+    }
+   ],
+   "props": [
+    "clock"
+   ],
+   "say": "But the famous camp was not his first try. In the summer of nineteen fifty-three, Sherif ran a similar camp at a place called Middle Grove, in the hills upstate. You will rarely find it in a textbook."
+  },
+  {
+   "who": [
+    {
+     "shirt": "blue",
+     "mood": "happy",
+     "name": "Panthers"
+    },
+    {
+     "shirt": "green",
+     "mood": "happy",
+     "name": "Pythons"
+    }
+   ],
+   "say": "There, the boys spent the first days together and made friends. Then the staff split them into two teams, the Panthers and the Pythons, and set up a tournament. One judge later recalled a knife as the grand prize."
+  },
+  {
+   "type": "list",
+   "heading": "Stirring up trouble",
+   "items": [
+    "Pushing the teams apart",
+    "A tent torn down",
+    "Belongings trampled"
+   ],
+   "props": [
+    "exclaim"
+   ],
+   "say": "But the boys stayed friendly, so the staff tried to stir things up. According to the writer and psychologist Gina Perry, one assistant tore down a team's tent and trampled the campers' belongings."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled",
+    "say": [
+     "Is this",
+     "a test?"
+    ]
+   },
+   "text": [
+    "Microphones.",
+    "A notebook",
+    "full of notes."
+   ],
+   "punch": true,
+   "side": "left",
+   "props": [
+    "question"
+   ],
+   "say": "The boys got suspicious. One asked what the microphones hanging in the mess hall were for. Then a boy found a staff notebook, full of detailed notes about them."
+  },
+  {
+   "type": "stamp",
+   "stamp": "FAILED",
+   "text": [
+    "The boys would",
+    "not fight."
+   ],
+   "at": "abandoned",
+   "say": "The boys refused to turn on each other. The study was abandoned, and Sherif saw it as a failure. For decades it was mostly left out of the story you learned."
+  },
+  {
+   "tag": "Robbers Cave",
+   "type": "title",
+   "text": [
+    "Robbers Cave"
+   ],
+   "sub": "Oklahoma, summer 1954",
+   "say": "One year later, Sherif tries again, more carefully. This time the site is a Boy Scout camp inside Robbers Cave State Park, in the wooded hills of Oklahoma."
+  },
+  {
+   "type": "stat",
+   "big": "22",
+   "label": [
+    "boys, all about",
+    "eleven years old"
+   ],
+   "filled": 31,
+   "say": "You are one of twenty-two boys. All about eleven, all white and Protestant, from similar homes. None of you knew each other before. Sherif picked you to be as alike as possible."
+  },
+  {
+   "type": "versus",
+   "left": {
+    "head": "Group one",
+    "items": [
+     "eleven boys",
+     "own cabin"
+    ]
+   },
+   "right": {
+    "head": "Group two",
+    "items": [
+     "eleven boys",
+     "own cabin"
+    ]
+   },
+   "say": "You arrive in two separate groups of eleven, and the groups are put in cabins far apart. For the first days, neither group knows the other one exists."
+  },
+  {
+   "type": "timeline",
+   "items": [
+    {
+     "when": "Stage 1",
+     "what": "build two groups"
+    },
+    {
+     "when": "Stage 2",
+     "what": "make them compete"
+    },
+    {
+     "when": "Stage 3",
+     "what": "try to make peace"
+    }
+   ],
+   "say": "Sherif's plan has three stages. First, let each group bond on its own. Then, make the groups compete. Finally, see what it takes to make peace. You will live through all three."
+  },
+  {
+   "tag": "Us and them",
+   "who": [
+    {
+     "shirt": "blue",
+     "mood": "happy"
+    },
+    {
+     "shirt": "terra",
+     "mood": "happy"
+    },
+    {
+     "shirt": "green",
+     "mood": "happy"
+    }
+   ],
+   "say": "Your group hikes, swims, and cooks together. You carry canoes and find a swimming hole. Fast, you have leaders, inside jokes, and rules of your own."
+  },
+  {
+   "type": "stamp",
+   "stamp": "RATTLERS",
+   "text": [
+    "Your group",
+    "has a name."
+   ],
+   "at": "rattlers",
+   "say": "You even pick a name. Your group becomes the Rattlers, and the name goes on a flag. The other group, you will soon learn, calls itself the Eagles."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "angry",
+    "say": [
+     "Our field!"
+    ]
+   },
+   "text": [
+    "Strangers on",
+    "your diamond."
+   ],
+   "side": "right",
+   "say": "Near the end of the first week, you hear voices at the ball field. Other boys, on your diamond. Instantly it's our field, and they are the intruders."
+  },
+  {
+   "tag": "The war",
+   "type": "list",
+   "heading": "The tournament",
+   "items": [
+    "Baseball",
+    "Tug of war",
+    "Tent pitching",
+    "Treasure hunt"
+   ],
+   "say": "Now the staff announce a tournament. Baseball, tug of war, tent pitching, a treasure hunt. Points for every win, posted for everyone to see."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "wow"
+   },
+   "text": [
+    "A trophy.",
+    "Medals.",
+    "Pocket knives."
+   ],
+   "punch": true,
+   "side": "right",
+   "say": "The winning team gets a trophy, medals, and a shiny pocket knife for every boy. The losers get nothing. Only one group can win."
+  },
+  {
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "angry",
+     "say": [
+      "Cheaters!"
+     ]
+    },
+    {
+     "shirt": "blue",
+     "mood": "angry",
+     "say": [
+      "Losers!"
+     ]
+    }
+   ],
+   "say": "Within days, the name-calling starts. Insults fly at every meal. Nobody wants to sit near the other group."
+  },
+  {
+   "type": "stamp",
+   "stamp": "BURNED",
+   "text": [
+    "The Eagles burn",
+    "your flag."
+   ],
+   "at": "flag",
+   "say": "After losing a tug of war, the Eagles find your flag hanging by the field. They take it down and burn it."
+  },
+  {
+   "type": "timeline",
+   "items": [
+    {
+     "when": "Night",
+     "what": "you raid their cabin"
+    },
+    {
+     "when": "Next day",
+     "what": "they raid back"
+    },
+    {
+     "when": "Meanwhile",
+     "what": "socks filled with rocks"
+    }
+   ],
+   "say": "Your group answers with a night raid on their cabin. Beds are flipped and things are taken. They raid back in daylight, carrying sticks. Some boys fill socks with rocks, just in case."
+  },
+  {
+   "type": "stamp",
+   "stamp": "STOLEN",
+   "text": [
+    "The knives and",
+    "the medals."
+   ],
+   "at": "raids",
+   "say": "The Eagles win the tournament, with some quiet help from the staff, accounts say. That same day, your group raids them again and takes the knives and the medals."
+  },
+  {
+   "type": "stat",
+   "big": "93%",
+   "label": [
+    "of friends named were",
+    "from their own group"
+   ],
+   "filled": 93,
+   "say": "Then the researchers ask every boy to name his friends at camp. About ninety-three percent of the friends named come from their own group. Two weeks earlier, these boys were strangers."
+  },
+  {
+   "type": "quote",
+   "quote": [
+    "sneaky,",
+    "smart alecks,",
+    "stinkers"
+   ],
+   "who": "words chosen for the other group",
+   "say": "Asked to describe the other group, many boys picked words like sneaky, smart alecks, and stinkers. Their own group? Brave, tough, and friendly."
+  },
+  {
+   "tag": "Making peace",
+   "type": "versus",
+   "left": {
+    "head": "Just meeting",
+    "items": [
+     "shared meals",
+     "a movie",
+     "fireworks"
+    ]
+   },
+   "right": {
+    "head": "Result",
+    "items": [
+     "food fights",
+     "more insults"
+    ]
+   },
+   "say": "Now Sherif tries to undo it. First, simple contact. The groups eat together, watch a movie, and set off fireworks. It doesn't work. Meals turn into food fights."
+  },
+  {
+   "type": "stamp",
+   "stamp": "NO WATER",
+   "text": [
+    "The camp's water",
+    "stops."
+   ],
+   "at": "stops",
+   "say": "So the staff create a problem nobody can solve alone. One day, the camp's water stops. The staff say vandals may have damaged the line."
+  },
+  {
+   "who": [
+    {
+     "shirt": "blue",
+     "mood": "happy",
+     "arms": [
+      1,
+      1
+     ]
+    },
+    {
+     "shirt": "terra",
+     "mood": "happy",
+     "arms": [
+      1,
+      1
+     ]
+    },
+    {
+     "shirt": "green",
+     "mood": "happy",
+     "arms": [
+      1,
+      1
+     ]
+    }
+   ],
+   "say": "Both groups follow the pipe up to the tank, and find a sack stuffed into the faucet. For about forty-five minutes, Eagles and Rattlers work side by side to clear it. When the water flows, they cheer together."
+  },
+  {
+   "type": "stat",
+   "big": "$15",
+   "label": [
+    "for a movie night",
+    "nobody can pay alone"
+   ],
+   "props": [
+    "dollar"
+   ],
+   "say": "Next comes a movie night. The boys vote for Treasure Island, but renting it costs fifteen dollars, more than the camp says it can pay. So both groups chip in together."
+  },
+  {
+   "who": [
+    {
+     "shirt": "khaki",
+     "mood": "puzzled"
+    },
+    {
+     "shirt": "terra",
+     "mood": "calm"
+    },
+    {
+     "shirt": "blue",
+     "mood": "puzzled"
+    }
+   ],
+   "say": "On a trip away from camp, the truck that should fetch everyone's food won't start. The boys grab a rope, the same rope from the tug of war, and pull together until it starts."
+  },
+  {
+   "type": "bars",
+   "heading": "Friends from the other group",
+   "unit": "%",
+   "bars": [
+    {
+     "label": "Rattlers before",
+     "value": 6
+    },
+    {
+     "label": "Rattlers after",
+     "value": 36,
+     "hot": true
+    },
+    {
+     "label": "Eagles before",
+     "value": 8
+    },
+    {
+     "label": "Eagles after",
+     "value": 23,
+     "hot": true
+    }
+   ],
+   "say": "By the end, the friend lists change. Rattlers naming an Eagle as a friend rise from about six percent to about thirty-six. For the Eagles, from about eight to about twenty-three."
+  },
+  {
+   "who": [
+    {
+     "shirt": "blue",
+     "mood": "happy"
+    },
+    {
+     "shirt": "terra",
+     "mood": "happy"
+    },
+    {
+     "shirt": "green",
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "bulb"
+   ],
+   "say": "On the last day, the boys ask to ride home together on one bus. At a stop on the way, the Rattlers spend their five dollar prize on treats for both groups. Not every grudge vanished, but the war was over."
+  },
+  {
+   "type": "quote",
+   "quote": [
+    "Competition makes",
+    "enemies. Shared goals",
+    "make friends."
+   ],
+   "who": "the textbook lesson",
+   "say": "And that became the lesson in textbooks for decades. Competition creates enemies. Shared goals turn them back into friends. It is simple, hopeful, and partly true."
+  },
+  {
+   "tag": "The twist",
+   "who": {
+    "shirt": "khaki",
+    "hair": "mop",
+    "mood": "calm",
+    "name": "Gina Perry"
+   },
+   "text": [
+    "Tapes, notes,",
+    "letters, and",
+    "the boys"
+   ],
+   "side": "right",
+   "props": [
+    "book"
+   ],
+   "say": "Decades later, the Australian psychologist Gina Perry dug through Sherif's archive of tapes, notes, and letters. She also tracked down several of the boys, by then men in their seventies."
+  },
+  {
+   "type": "list",
+   "heading": "What the archive shows",
+   "items": [
+    "Staff nudged the contests",
+    "Frustrations were set up",
+    "Fights were allowed to run"
+   ],
+   "say": "In her book, The Lost Boys, she argues the conflict did not simply grow by itself. Even Sherif's own report describes timing a picnic so that one group arrived late, to find the best food gone."
+  },
+  {
+   "type": "versus",
+   "left": {
+    "head": "The legend",
+    "items": [
+     "hate grows by itself",
+     "boys turn savage"
+    ]
+   },
+   "right": {
+    "head": "The archive",
+    "items": [
+     "adults pushed it",
+     "boys watched the staff"
+    ]
+   },
+   "say": "Perry also says the boys watched the adults closely, trying to guess what the men wanted them to do. So was the hatred natural, or partly a performance for the men with notebooks?"
+  },
+  {
+   "type": "stamp",
+   "stamp": "1953",
+   "text": [
+    "The camp where",
+    "it failed."
+   ],
+   "at": "grove",
+   "say": "And then there is Middle Grove, the camp where the boys refused to fight at all. If competition alone made enemies, why did it fail there?"
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "puzzled"
+   },
+   "text": [
+    "Not born",
+    "to hate."
+   ],
+   "punch": true,
+   "side": "left",
+   "say": "Some researchers still defend the core idea. Competing for a prize only one side can win really can make groups hostile, and shared goals really can help. But this camp is not proof that we are born to hate outsiders."
+  },
+  {
+   "tag": "What it means",
+   "type": "list",
+   "heading": "When groups clash",
+   "items": [
+    "Who set up the contest?",
+    "Who gains from the fight?",
+    "What goal do we share?"
+   ],
+   "say": "So what does it mean for you? When two teams, two departments, or two families are at war, ask who set up the contest, and who gains from the fight."
+  },
+  {
+   "who": {
+    "shirt": "terra",
+    "mood": "happy"
+   },
+   "text": [
+    "One rope.",
+    "One truck."
+   ],
+   "punch": true,
+   "side": "right",
+   "props": [
+    "bulb"
+   ],
+   "say": "And remember the rope. The way out of us versus them was never another speech. It was a problem neither side could fix alone, like an empty water tank, or a truck stuck far from camp."
+  },
+  {
+   "tag": "Final question",
+   "type": "stamp",
+   "stamp": "US?",
+   "text": [
+    "Who is your",
+    "other group?"
+   ],
+   "at": "honest",
+   "say": "So be honest. Who is the other group in your life? And is that fight really yours, or did someone set it up? Tell me in the comments."
+  },
+  {
+   "type": "title",
+   "text": [
+    "Subscribe"
+   ],
+   "sub": "for the next experiment",
+   "who": [
+    {
+     "shirt": "terra",
+     "mood": "happy"
+    }
+   ],
+   "say": "And if you want the real story behind the next famous experiment, subscribe. There is always more to it than the legend."
+  }
+ ]
+}

@@ -331,6 +331,72 @@
         "Loftus, E. F., & Pickrell, J. E. (1995). The formation of false memories. Psychiatric Annals, 25(12), 720-725.",
         "Murphy, G., Dawson, C. A., Huston, C., et al. (2023). Lost in the mall again: A preregistered replication and extension of Loftus & Pickrell (1995). Memory, 31(6), 1-13."
       ]
+    },
+    {
+      "slug": "choice-blindness",
+      "title": "Choice Blindness (Johansson & Hall, 2005)",
+      "angle": "You pick the more attractive of two faces. The researcher slides the photo back to you and asks why you chose her. It is the face you rejected.",
+      "facts": [
+        "2005, Lund University, Sweden: Petter Johansson, Lars Hall and colleagues showed 120 volunteers pairs of photos of women's faces and asked which one they found more attractive (Science, 2005).",
+        "On a few of the pairs, the researcher used a sleight-of-hand card trick to hand back the face the person had NOT chosen, then asked them to explain their choice.",
+        "Only about a quarter of these swapped trials were noticed (sources give roughly 13% to 26% depending on how detection is counted).",
+        "Many people gave confident reasons for a choice they never made, sometimes naming details only the rejected face had, such as earrings."
+      ],
+      "twist": "People did not just miss the swap; they defended it, inventing reasons on the spot. The same team later found the effect with tasted jams, smelled teas and even political survey answers.",
+      "ending_question": "How sure are you that you know why you chose what you chose?",
+      "sources": [
+        "Johansson, P., Hall, L., Sikstrom, S., & Olsson, A. (2005). Failure to detect mismatches between intention and outcome in a simple decision task. Science, 310(5745), 116-119.",
+        "Hall, L., Johansson, P., Tarning, B., Sikstrom, S., & Deutgen, T. (2010). Magic at the marketplace: Choice blindness for the taste of jam and the smell of tea. Cognition, 117(1), 54-61."
+      ]
+    },
+    {
+      "slug": "small-sign",
+      "title": "The Tiny Sign First (Freedman & Fraser, 1966)",
+      "angle": "A stranger at your door asks to put a huge, ugly 'Drive Carefully' billboard on your front lawn. You'd say no. Unless, two weeks ago, you said yes to something tiny.",
+      "facts": [
+        "1966, Palo Alto, California: Jonathan Freedman and Scott Fraser had a researcher ask homeowners to let a large, badly lettered 'Drive Carefully' sign be put up on their front lawn.",
+        "Asked cold, only about 17% agreed.",
+        "Homeowners who had agreed about two weeks earlier to a tiny request, putting a small three-inch 'Be a safe driver' sign in a window, agreed about 76% of the time.",
+        "Even an unrelated small first request (signing a 'Keep California Beautiful' petition) raised agreement to roughly half."
+      ],
+      "twist": "The small yes seems to change how you see yourself ('I'm the kind of person who cares about this'). Later research found the foot-in-the-door effect is real but usually much smaller and less reliable than in this study.",
+      "ending_question": "What big yes did a tiny yes talk you into?",
+      "sources": [
+        "Freedman, J. L., & Fraser, S. C. (1966). Compliance without pressure: The foot-in-the-door technique. Journal of Personality and Social Psychology, 4(2), 195-202."
+      ]
+    },
+    {
+      "slug": "warm-teacher",
+      "title": "The Warm Teacher (Nisbett & Wilson, 1977)",
+      "angle": "You watch a video of a lecturer with a strong accent. In your version he is warm and friendly. Then you rate his looks, his accent, his gestures.",
+      "facts": [
+        "1977, University of Michigan: Richard Nisbett and Timothy Wilson showed 118 students one of two videotaped interviews with the same college instructor, a Belgian who spoke English with a noticeable accent.",
+        "In one tape he was warm, friendly and enthusiastic; in the other, cold, rigid and distrustful.",
+        "Students who saw the warm version rated his appearance and mannerisms as appealing, and most of those who saw the cold version rated the same features as irritating.",
+        "Asked if his likability had affected their ratings, students denied it, and many in the cold group said the influence went the other way: they disliked him because of his looks and accent."
+      ],
+      "twist": "One impression (warm or cold) spread to everything else, a 'halo effect', and people could not see it happening even when told it might. Some accounts note the accent result was weaker than the appearance result.",
+      "ending_question": "Who do you find annoying for a reason that isn't the real reason?",
+      "sources": [
+        "Nisbett, R. E., & Wilson, T. D. (1977). The halo effect: Evidence for unconscious alteration of judgments. Journal of Personality and Social Psychology, 35(4), 250-256."
+      ]
+    },
+    {
+      "slug": "fake-patients",
+      "title": "Sane in Insane Places (Rosenhan, 1973)",
+      "angle": "You walk into a psychiatric hospital and say you hear a voice saying one word: 'thud'. They admit you. From then on you act completely normal. How long until they let you go?",
+      "facts": [
+        "1973, Science: Stanford psychologist David Rosenhan reported that eight healthy people, himself included, got themselves admitted to 12 US psychiatric hospitals by claiming to hear voices saying words like 'empty', 'hollow' and 'thud'.",
+        "Once admitted they said the voices had stopped and behaved normally. The paper reports stays of 7 to 52 days, about 19 days on average, and none was spotted as a fake by staff.",
+        "The paper says other patients often suspected them ('You're not crazy, you're a journalist'), and staff described normal note-taking as 'writing behavior'."
+      ],
+      "twist": "In 2019 journalist Susannah Cahalan dug through Rosenhan's private records for her book The Great Pretender. She could confirm only a couple of the pseudopatients, found that his own medical record did not match what he published, and that a participant whose experience was positive (Harry Lando) was left out. Many now consider the study unreliable or worse.",
+      "ending_question": "How much of what you 'know' comes from one famous study nobody checked?",
+      "sources": [
+        "Rosenhan, D. L. (1973). On being sane in insane places. Science, 179(4070), 250-258.",
+        "Cahalan, S. (2019). The Great Pretender: The Undercover Mission That Changed Our Understanding of Madness. Grand Central Publishing.",
+        "Scull, A. (2023). Rosenhan revisited: successful scientific fraud. History of Psychiatry, 34(2)."
+      ]
     }
   ]
 }

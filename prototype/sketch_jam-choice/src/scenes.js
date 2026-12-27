@@ -103,8 +103,8 @@ const SCENES = [
   handLetter('~60%', 300, 930, 72, { face: 'marker', col: SK.terra, key: 'v4a', reveal: ev(when('shoppers') + 0.6, 0.3) });
   if (TT >= when('compared')) {
     handLetter('6 jams', 760, 600, 50, { face: 'marker', col: SK.ink, key: 'l4b', reveal: ev(when('compared'), 0.3) });
-    iconPeople(630, 680, 5, 2, 64, 4, ev(when('percent', 2) - 0.4, 0.6), 'i4b', SK.graph);
-    handLetter('~40%', 760, 930, 72, { face: 'marker', col: SK.graph, key: 'v4b', reveal: ev(when('percent', 2), 0.3) });
+    iconPeople(630, 680, 5, 2, 64, 4, ev(when('compared') + 0.4, 0.6), 'i4b', SK.graph);
+    handLetter('~40%', 760, 930, 72, { face: 'marker', col: SK.graph, key: 'v4b', reveal: ev(when('small'), 0.3) });
   }
   if (TT >= when('attention')) checkMark(300, 1060, 1.2, ev(when('attention') + 0.3, 0.3), SK.green, 'ck4');
   pageTag('attention');
@@ -114,7 +114,7 @@ const SCENES = [
 () => {
   sketchPage({ grid: 'ruled' });
   handLetter('WHO BUYS?', 540, 470, 70, { face: 'marker', col: SK.ink, key: 't5', reveal: ev(when('buys'), 0.4) });
-  buyGrids(when('percent', 3), 1e9);
+  buyGrids(when('only', 2), 1e9);
   pageTag('buying');
   say([[S[4], ['but who actually', 'buys?'], [[1, 'buys?']]], [when('big', 2), ['big table: only', 'about 3% buy a jar.'], [[1, '3%']]]], S[4]);
 },

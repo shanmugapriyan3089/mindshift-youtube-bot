@@ -160,13 +160,13 @@ const SCENES = [
   sketchPage({ grid: 'dots' }); ground('g8', GY);
   frame(210, 420, 660, 330, 'scr8', ev(S[7], 0.3));
   crashPair(540, 660, 0.9, 92 * 0.9, 1, 'c8');
-  handLetter('the real film', 540, 480, 38, { col: SK.graph, key: 'rf8', reveal: ev(S[7], 0.3) });
+  handLetter('the real footage', 540, 480, 40, { col: SK.graph, key: 'rf8', reveal: ev(S[7], 0.3) });
   stamp('NO GLASS', 540, 830, when('no') + 0.1, -0.06, 's8');
   // the memory: graphite shards pencilled in where there were none
   if (TT >= when('memory')) for (let i = 0; i < 6; i++) { const x = 380 + i * 64, y = 715 - (i % 2) * 25, k = ev(when('memory') + i * 0.08, 0.25);
     gpencil([[x, y], [x + 22, y - 30], [x + 34, y + 4]], { key: 'sh8' + i, w: 4, col: SK.red, a: 0.9, part: k, closed: true }); }
   if (TT >= when('answer')) handLetter('not just your answer', 350, 960, 44, { col: SK.ink, key: 'na8', reveal: ev(when('answer') - 0.3, 0.4) });
-  if (TT >= when('memory')) handLetter('your MEMORY.', 350, 1080, 62, { face: 'marker', col: SK.red, key: 'mm8', reveal: ev(when('memory'), 0.4) });
+  if (TT >= when('memory')) handLetter('your MEMORY', 350, 1080, 62, { face: 'marker', col: SK.red, key: 'mm8', reveal: ev(when('memory'), 0.4) });
   person(790, onGround(GY, 62), 62, { key: 'hero', mood: TT >= when('memory') ? 'scared' : 'wow', look: [-0.6, -1], arms: [-1.2, -1.2] });
   pageTag('the twist');
   say([[S[7], ['there was no', 'broken glass.'], [[0, 'no']]], [when('answer') - 0.4, ['it changed', 'your memory.'], [[1, 'memory.']]]], S[7]);
