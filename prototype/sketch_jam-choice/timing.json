@@ -1,0 +1,831 @@
+{
+ "S": [
+  0.0,
+  9.23,
+  17.46,
+  25.85,
+  34.04,
+  41.19,
+  49.06,
+  57.09,
+  64.16,
+  71.07
+ ],
+ "words": [
+  {
+   "text": "You",
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "text": "stop",
+   "start": 0.48,
+   "end": 0.92
+  },
+  {
+   "text": "at",
+   "start": 0.92,
+   "end": 1.18
+  },
+  {
+   "text": "a",
+   "start": 1.18,
+   "end": 1.42
+  },
+  {
+   "text": "table",
+   "start": 1.42,
+   "end": 1.74
+  },
+  {
+   "text": "piled",
+   "start": 1.74,
+   "end": 2.24
+  },
+  {
+   "text": "with",
+   "start": 2.24,
+   "end": 2.64
+  },
+  {
+   "text": "jam,",
+   "start": 2.64,
+   "end": 3.08
+  },
+  {
+   "text": "24",
+   "start": 3.8,
+   "end": 4.4
+  },
+  {
+   "text": "flavors.",
+   "start": 4.4,
+   "end": 4.9
+  },
+  {
+   "text": "You",
+   "start": 5.54,
+   "end": 5.78
+  },
+  {
+   "text": "taste",
+   "start": 5.78,
+   "end": 6.1
+  },
+  {
+   "text": "a",
+   "start": 6.1,
+   "end": 6.26
+  },
+  {
+   "text": "few,",
+   "start": 6.26,
+   "end": 6.48
+  },
+  {
+   "text": "then",
+   "start": 6.92,
+   "end": 7.2
+  },
+  {
+   "text": "walk",
+   "start": 7.2,
+   "end": 7.56
+  },
+  {
+   "text": "away",
+   "start": 7.56,
+   "end": 7.86
+  },
+  {
+   "text": "with",
+   "start": 7.86,
+   "end": 8.12
+  },
+  {
+   "text": "nothing.",
+   "start": 8.12,
+   "end": 8.48
+  },
+  {
+   "text": "The",
+   "start": 9.64,
+   "end": 9.64
+  },
+  {
+   "text": "year",
+   "start": 9.64,
+   "end": 9.9
+  },
+  {
+   "text": "2000,",
+   "start": 9.9,
+   "end": 10.62
+  },
+  {
+   "text": "a",
+   "start": 11.12,
+   "end": 11.3
+  },
+  {
+   "text": "fancy",
+   "start": 11.3,
+   "end": 11.72
+  },
+  {
+   "text": "grocery",
+   "start": 11.72,
+   "end": 12.06
+  },
+  {
+   "text": "store",
+   "start": 12.06,
+   "end": 12.44
+  },
+  {
+   "text": "in",
+   "start": 12.44,
+   "end": 12.64
+  },
+  {
+   "text": "California.",
+   "start": 12.64,
+   "end": 13.18
+  },
+  {
+   "text": "Two",
+   "start": 13.88,
+   "end": 14.1
+  },
+  {
+   "text": "psychologists",
+   "start": 14.1,
+   "end": 14.76
+  },
+  {
+   "text": "run",
+   "start": 14.76,
+   "end": 15.3
+  },
+  {
+   "text": "a",
+   "start": 15.3,
+   "end": 15.58
+  },
+  {
+   "text": "jam",
+   "start": 15.58,
+   "end": 15.9
+  },
+  {
+   "text": "-tasting",
+   "start": 15.9,
+   "end": 16.34
+  },
+  {
+   "text": "booth.",
+   "start": 16.34,
+   "end": 16.68
+  },
+  {
+   "text": "Some",
+   "start": 17.78,
+   "end": 18.0
+  },
+  {
+   "text": "days,",
+   "start": 18.0,
+   "end": 18.28
+  },
+  {
+   "text": "the",
+   "start": 18.56,
+   "end": 18.6
+  },
+  {
+   "text": "table",
+   "start": 18.6,
+   "end": 18.96
+  },
+  {
+   "text": "shows",
+   "start": 18.96,
+   "end": 19.36
+  },
+  {
+   "text": "24",
+   "start": 19.36,
+   "end": 20.14
+  },
+  {
+   "text": "jams.",
+   "start": 20.14,
+   "end": 20.6
+  },
+  {
+   "text": "Other",
+   "start": 21.12,
+   "end": 21.36
+  },
+  {
+   "text": "days,",
+   "start": 21.36,
+   "end": 21.62
+  },
+  {
+   "text": "only",
+   "start": 21.9,
+   "end": 22.08
+  },
+  {
+   "text": "six.",
+   "start": 22.08,
+   "end": 22.4
+  },
+  {
+   "text": "Everyone",
+   "start": 23.12,
+   "end": 23.46
+  },
+  {
+   "text": "who",
+   "start": 23.46,
+   "end": 23.78
+  },
+  {
+   "text": "stops",
+   "start": 23.78,
+   "end": 24.14
+  },
+  {
+   "text": "gets",
+   "start": 24.14,
+   "end": 24.5
+  },
+  {
+   "text": "a",
+   "start": 24.5,
+   "end": 24.66
+  },
+  {
+   "text": "coupon.",
+   "start": 24.66,
+   "end": 24.92
+  },
+  {
+   "text": "The",
+   "start": 25.96,
+   "end": 26.26
+  },
+  {
+   "text": "big",
+   "start": 26.26,
+   "end": 26.64
+  },
+  {
+   "text": "table",
+   "start": 26.64,
+   "end": 27.06
+  },
+  {
+   "text": "wins",
+   "start": 27.06,
+   "end": 27.46
+  },
+  {
+   "text": "attention.",
+   "start": 27.46,
+   "end": 28.04
+  },
+  {
+   "text": "About",
+   "start": 28.04,
+   "end": 28.78
+  },
+  {
+   "text": "60",
+   "start": 28.78,
+   "end": 29.36
+  },
+  {
+   "text": "%",
+   "start": 29.36,
+   "end": 29.7
+  },
+  {
+   "text": "of",
+   "start": 29.7,
+   "end": 29.86
+  },
+  {
+   "text": "shoppers",
+   "start": 29.86,
+   "end": 30.18
+  },
+  {
+   "text": "stop,",
+   "start": 30.18,
+   "end": 30.6
+  },
+  {
+   "text": "compared",
+   "start": 31.2,
+   "end": 31.26
+  },
+  {
+   "text": "with",
+   "start": 31.26,
+   "end": 31.48
+  },
+  {
+   "text": "about",
+   "start": 31.48,
+   "end": 31.7
+  },
+  {
+   "text": "40",
+   "start": 31.7,
+   "end": 32.12
+  },
+  {
+   "text": "%",
+   "start": 32.12,
+   "end": 32.48
+  },
+  {
+   "text": "at",
+   "start": 32.48,
+   "end": 32.68
+  },
+  {
+   "text": "the",
+   "start": 32.68,
+   "end": 32.8
+  },
+  {
+   "text": "small",
+   "start": 32.8,
+   "end": 33.06
+  },
+  {
+   "text": "one.",
+   "start": 33.06,
+   "end": 33.34
+  },
+  {
+   "text": "But",
+   "start": 34.42,
+   "end": 34.46
+  },
+  {
+   "text": "then,",
+   "start": 34.46,
+   "end": 34.76
+  },
+  {
+   "text": "look",
+   "start": 35.02,
+   "end": 35.18
+  },
+  {
+   "text": "at",
+   "start": 35.18,
+   "end": 35.3
+  },
+  {
+   "text": "who",
+   "start": 35.3,
+   "end": 35.54
+  },
+  {
+   "text": "actually",
+   "start": 35.54,
+   "end": 36.06
+  },
+  {
+   "text": "buys.",
+   "start": 36.06,
+   "end": 36.42
+  },
+  {
+   "text": "At",
+   "start": 37.1,
+   "end": 37.22
+  },
+  {
+   "text": "the",
+   "start": 37.22,
+   "end": 37.36
+  },
+  {
+   "text": "big",
+   "start": 37.36,
+   "end": 37.54
+  },
+  {
+   "text": "table,",
+   "start": 37.54,
+   "end": 37.88
+  },
+  {
+   "text": "only",
+   "start": 38.28,
+   "end": 38.42
+  },
+  {
+   "text": "about",
+   "start": 38.42,
+   "end": 38.76
+  },
+  {
+   "text": "3",
+   "start": 38.76,
+   "end": 39.2
+  },
+  {
+   "text": "%",
+   "start": 39.2,
+   "end": 39.76
+  },
+  {
+   "text": "buy",
+   "start": 39.76,
+   "end": 40.04
+  },
+  {
+   "text": "a",
+   "start": 40.04,
+   "end": 40.2
+  },
+  {
+   "text": "jar.",
+   "start": 40.2,
+   "end": 40.44
+  },
+  {
+   "text": "At",
+   "start": 41.38,
+   "end": 41.62
+  },
+  {
+   "text": "the",
+   "start": 41.62,
+   "end": 41.82
+  },
+  {
+   "text": "small",
+   "start": 41.82,
+   "end": 42.16
+  },
+  {
+   "text": "table,",
+   "start": 42.16,
+   "end": 42.56
+  },
+  {
+   "text": "about",
+   "start": 42.9,
+   "end": 43.18
+  },
+  {
+   "text": "30",
+   "start": 43.18,
+   "end": 43.76
+  },
+  {
+   "text": "%",
+   "start": 43.76,
+   "end": 44.18
+  },
+  {
+   "text": "do.",
+   "start": 44.18,
+   "end": 44.44
+  },
+  {
+   "text": "Roughly",
+   "start": 45.06,
+   "end": 45.44
+  },
+  {
+   "text": "10",
+   "start": 45.44,
+   "end": 45.78
+  },
+  {
+   "text": "times",
+   "start": 45.78,
+   "end": 46.18
+  },
+  {
+   "text": "more,",
+   "start": 46.18,
+   "end": 46.56
+  },
+  {
+   "text": "with",
+   "start": 46.76,
+   "end": 46.98
+  },
+  {
+   "text": "far",
+   "start": 46.98,
+   "end": 47.4
+  },
+  {
+   "text": "fewer",
+   "start": 47.4,
+   "end": 47.74
+  },
+  {
+   "text": "choices.",
+   "start": 47.74,
+   "end": 48.18
+  },
+  {
+   "text": "Here's",
+   "start": 49.26,
+   "end": 49.6
+  },
+  {
+   "text": "the",
+   "start": 49.6,
+   "end": 49.74
+  },
+  {
+   "text": "twist.",
+   "start": 49.74,
+   "end": 50.04
+  },
+  {
+   "text": "Later",
+   "start": 50.6,
+   "end": 50.88
+  },
+  {
+   "text": "reviews",
+   "start": 50.88,
+   "end": 51.32
+  },
+  {
+   "text": "of",
+   "start": 51.32,
+   "end": 51.64
+  },
+  {
+   "text": "dozens",
+   "start": 51.64,
+   "end": 52.02
+  },
+  {
+   "text": "of",
+   "start": 52.02,
+   "end": 52.26
+  },
+  {
+   "text": "studies",
+   "start": 52.26,
+   "end": 52.62
+  },
+  {
+   "text": "found",
+   "start": 52.62,
+   "end": 53.18
+  },
+  {
+   "text": "the",
+   "start": 53.18,
+   "end": 53.38
+  },
+  {
+   "text": "effect",
+   "start": 53.38,
+   "end": 53.7
+  },
+  {
+   "text": "is",
+   "start": 53.7,
+   "end": 53.98
+  },
+  {
+   "text": "often",
+   "start": 53.98,
+   "end": 54.36
+  },
+  {
+   "text": "small,",
+   "start": 54.36,
+   "end": 54.88
+  },
+  {
+   "text": "and",
+   "start": 55.3,
+   "end": 55.54
+  },
+  {
+   "text": "sometimes",
+   "start": 55.54,
+   "end": 56.0
+  },
+  {
+   "text": "missing.",
+   "start": 56.0,
+   "end": 56.4
+  },
+  {
+   "text": "Too",
+   "start": 57.02,
+   "end": 57.58
+  },
+  {
+   "text": "many",
+   "start": 57.58,
+   "end": 57.84
+  },
+  {
+   "text": "options",
+   "start": 57.84,
+   "end": 58.46
+  },
+  {
+   "text": "seem",
+   "start": 58.46,
+   "end": 58.82
+  },
+  {
+   "text": "to",
+   "start": 58.82,
+   "end": 59.02
+  },
+  {
+   "text": "freeze",
+   "start": 59.02,
+   "end": 59.44
+  },
+  {
+   "text": "you,",
+   "start": 59.44,
+   "end": 59.94
+  },
+  {
+   "text": "mainly",
+   "start": 60.28,
+   "end": 60.48
+  },
+  {
+   "text": "when",
+   "start": 60.48,
+   "end": 60.8
+  },
+  {
+   "text": "the",
+   "start": 60.8,
+   "end": 60.94
+  },
+  {
+   "text": "choice",
+   "start": 60.94,
+   "end": 61.18
+  },
+  {
+   "text": "is",
+   "start": 61.18,
+   "end": 61.36
+  },
+  {
+   "text": "hard,",
+   "start": 61.36,
+   "end": 61.74
+  },
+  {
+   "text": "and",
+   "start": 62.08,
+   "end": 62.14
+  },
+  {
+   "text": "you",
+   "start": 62.14,
+   "end": 62.22
+  },
+  {
+   "text": "don't",
+   "start": 62.22,
+   "end": 62.56
+  },
+  {
+   "text": "know",
+   "start": 62.56,
+   "end": 62.68
+  },
+  {
+   "text": "what",
+   "start": 62.68,
+   "end": 62.82
+  },
+  {
+   "text": "you",
+   "start": 62.82,
+   "end": 62.98
+  },
+  {
+   "text": "want.",
+   "start": 62.98,
+   "end": 63.26
+  },
+  {
+   "text": "So,",
+   "start": 64.46,
+   "end": 64.68
+  },
+  {
+   "text": "where",
+   "start": 64.88,
+   "end": 65.16
+  },
+  {
+   "text": "in",
+   "start": 65.16,
+   "end": 65.32
+  },
+  {
+   "text": "your",
+   "start": 65.32,
+   "end": 65.64
+  },
+  {
+   "text": "life",
+   "start": 65.64,
+   "end": 65.92
+  },
+  {
+   "text": "are",
+   "start": 65.92,
+   "end": 66.22
+  },
+  {
+   "text": "too",
+   "start": 66.22,
+   "end": 66.52
+  },
+  {
+   "text": "many",
+   "start": 66.52,
+   "end": 66.74
+  },
+  {
+   "text": "options",
+   "start": 66.74,
+   "end": 67.18
+  },
+  {
+   "text": "stopping",
+   "start": 67.18,
+   "end": 67.74
+  },
+  {
+   "text": "you",
+   "start": 67.74,
+   "end": 68.0
+  },
+  {
+   "text": "from",
+   "start": 68.0,
+   "end": 68.16
+  },
+  {
+   "text": "choosing",
+   "start": 68.16,
+   "end": 68.46
+  },
+  {
+   "text": "anything",
+   "start": 68.46,
+   "end": 68.98
+  },
+  {
+   "text": "at",
+   "start": 68.98,
+   "end": 69.2
+  },
+  {
+   "text": "all?",
+   "start": 69.2,
+   "end": 69.42
+  },
+  {
+   "text": "Tell",
+   "start": 69.9,
+   "end": 70.0
+  },
+  {
+   "text": "me",
+   "start": 70.0,
+   "end": 70.1
+  },
+  {
+   "text": "below.",
+   "start": 70.1,
+   "end": 70.3
+  }
+ ]
+}
