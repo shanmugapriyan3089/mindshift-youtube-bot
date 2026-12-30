@@ -397,6 +397,70 @@
         "Cahalan, S. (2019). The Great Pretender: The Undercover Mission That Changed Our Understanding of Madness. Grand Central Publishing.",
         "Scull, A. (2023). Rosenhan revisited: successful scientific fraud. History of Psychiatry, 34(2)."
       ]
+    },
+    {
+      "slug": "cold-water",
+      "title": "More Pain, Better Memory (Kahneman et al., 1993)",
+      "angle": "Your hand is in painfully cold water for a full minute. Then you do it again, for longer. Asked which one to repeat, you pick the longer one.",
+      "facts": [
+        "1993, Psychological Science: Daniel Kahneman, Barbara Fredrickson, Charles Schreiber and Donald Redelmeier had 32 male students hold a hand in 14 degree C water.",
+        "Short trial: 60 seconds at 14 C. Long trial: the same 60 seconds, then 30 more seconds while the water was warmed slightly to about 15 C, still uncomfortable.",
+        "Asked which trial they would rather repeat, 22 of 32 (about 69%) chose the long one, which contained strictly more pain."
+      ],
+      "twist": "People judged the memory, not the minutes: the slightly better ending made the whole experience look milder (the peak-end rule and 'duration neglect').",
+      "ending_question": "Which memory of yours was saved, or ruined, by its last few minutes?",
+      "sources": [
+        "Kahneman, D., Fredrickson, B. L., Schreiber, C. A., & Redelmeier, D. A. (1993). When more pain is preferred to less: Adding a better end. Psychological Science, 4(6), 401-405."
+      ]
+    },
+    {
+      "slug": "rope-pull",
+      "title": "The Rope Pull (Ringelmann, 1913; Ingham et al., 1974)",
+      "angle": "You pull on a rope as hard as you can, alone. Then seven others grab the rope with you. You think you are still pulling just as hard.",
+      "facts": [
+        "Around 1913 French agricultural engineer Max Ringelmann measured how hard men pulled on a rope alone and in groups.",
+        "As reported later by Walther Moede (1927), if one man pulling alone is 100%, each man in a group of eight pulled on average only about 49% as hard as he did alone; groups of two about 93%, groups of three about 85%.",
+        "1974: Alan Ingham and colleagues repeated it with blindfolded people who believed others were pulling with them when they were actually pulling alone; their effort still dropped, so it was not only bad coordination."
+      ],
+      "twist": "The loss is mostly motivation, not teamwork: when nobody can tell your effort apart, you quietly ease off (later named 'social loafing' by Latane, Williams and Harkins, 1979). The exact 1913 numbers come to us second-hand, so hedge them.",
+      "ending_question": "In your last group project, how hard were you really pulling?",
+      "sources": [
+        "Ingham, A. G., Levinger, G., Graves, J., & Peckham, V. (1974). The Ringelmann effect: Studies of group size and group performance. Journal of Experimental Social Psychology, 10(4), 371-384.",
+        "Kravitz, D. A., & Martin, B. (1986). Ringelmann rediscovered: The original article. Journal of Personality and Social Psychology, 50(5), 936-941.",
+        "Latane, B., Williams, K., & Harkins, S. (1979). Many hands make light the work. Journal of Personality and Social Psychology, 37(6), 822-832."
+      ]
+    },
+    {
+      "slug": "slow-walk",
+      "title": "The Slow Walk to the Elevator (Bargh, Chen & Burrows, 1996)",
+      "angle": "You unscramble a few sentences full of words like 'Florida', 'wrinkle' and 'bingo'. Then you walk down the hall. Did those words just make you walk slower?",
+      "facts": [
+        "1996, New York University: John Bargh, Mark Chen and Lara Burrows had students unscramble sentences; for half, the words were linked to old age (Florida, wrinkle, bingo, grey).",
+        "A hidden confederate with a stopwatch timed how long each student took to walk down the hallway afterwards.",
+        "The 'old age' group walked more slowly, roughly a second slower over the hallway in the reported studies (each study had about 30 students)."
+      ],
+      "twist": "2012: Stephane Doyen and colleagues repeated it with infrared sensors instead of a stopwatch and found no slowdown, except when the experimenters themselves had been told to expect slow walking. The famous result may have come from the experimenters' expectations; it became a symbol of psychology's replication crisis.",
+      "ending_question": "How many 'proven' facts you believe were tested only once?",
+      "sources": [
+        "Bargh, J. A., Chen, M., & Burrows, L. (1996). Automaticity of social behavior: Direct effects of trait construct and stereotype activation on action. Journal of Personality and Social Psychology, 71(2), 230-244.",
+        "Doyen, S., Klein, O., Pichon, C. L., & Cleeremans, A. (2012). Behavioral priming: It's all in the mind, but whose mind? PLoS ONE, 7(1), e29081."
+      ]
+    },
+    {
+      "slug": "failed-prophecy",
+      "title": "When Prophecy Fails (Festinger, Riecken & Schachter, 1956)",
+      "angle": "You have quit your job and given away your things. A flood will end the world tonight, and a spaceship is coming to save you. Midnight comes. Nothing happens.",
+      "facts": [
+        "1954, Chicago area: Dorothy Martin (called 'Marian Keech' in the book) said messages from beings on a planet called Clarion warned of a great flood on December 21, 1954, and that believers would be rescued by a flying saucer.",
+        "Leon Festinger, Henry Riecken and Stanley Schachter had observers secretly join the small group; some members had quit jobs or given away possessions.",
+        "Their 1956 book When Prophecy Fails reports that after no saucer and no flood, the group announced their faith had saved the world, and the most committed began seeking publicity more than before. The case helped launch Festinger's theory of cognitive dissonance (1957)."
+      ],
+      "twist": "A 2025 archival study by Thomas Kelly, using the researchers' own notes, argues the book's famous story is largely wrong: the group had sought publicity before the failure too, and soon afterwards the leader backed away and the group broke up. The observers also took part in the group, which may have shaped it.",
+      "ending_question": "When the facts proved you wrong, did you change your mind or your story?",
+      "sources": [
+        "Festinger, L., Riecken, H. W., & Schachter, S. (1956). When Prophecy Fails. University of Minnesota Press.",
+        "Kelly, T. (2025). Debunking 'When Prophecy Fails'. Journal of the History of the Behavioral Sciences."
+      ]
     }
   ]
 }
